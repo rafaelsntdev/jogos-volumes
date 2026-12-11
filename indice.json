@@ -5,7 +5,7 @@
       "id": "beta",
       "nome": "Volume Beta",
       "descricao": "Caça-palavras com curiosidades.",
-      "versao": 1,
+      "versao": 2,
       "arquivo": "beta.json"
     }
   ]

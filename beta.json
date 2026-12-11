@@ -2,10 +2,430 @@
   "formato": 1,
   "id": "beta",
   "nome": "Volume Beta",
-  "versao": 1,
+  "versao": 2,
   "cacaPalavras": [
     {
-      "nome": "Animais",
+      "nome": "Bíblia",
+      "temas": [
+        {
+          "titulo": "Criação do mundo",
+          "texto": "A Bíblia começa contando a criação do mundo. Segundo o livro de Gênesis, Deus criou a luz, o céu, a terra, o mar, as plantas e os animais em seis dias. No sétimo dia, Ele descansou, e por isso esse dia ficou separado para o descanso.",
+          "palavras": ["BÍBLIA", "LUZ", "CÉU", "TERRA", "MAR", "PLANTAS", "ANIMAIS", "SÉTIMO", "GÊNESIS", "DESCANSO"]
+        },
+        {
+          "titulo": "Adão e Eva",
+          "texto": "Adão e Eva foram o primeiro homem e a primeira mulher, segundo a Bíblia. Eles viviam no Jardim do Éden, um lugar cheio de árvores e rios. Deus só pediu que não comessem o fruto de uma árvore, mas a serpente convenceu Eva, e os dois provaram o fruto.",
+          "palavras": ["ADÃO", "EVA", "HOMEM", "MULHER", "JARDIM", "ÉDEN", "ÁRVORE", "RIOS", "FRUTO", "SERPENTE"]
+        },
+        {
+          "titulo": "Arca de Noé",
+          "texto": "Deus pediu a Noé que construísse uma grande arca de madeira. Nela entraram Noé, sua família e um casal de cada espécie de animal. Choveu durante quarenta dias e quarenta noites. No fim, uma pomba voltou trazendo um ramo de oliveira, sinal de que as águas tinham baixado.",
+          "palavras": ["NOÉ", "ARCA", "MADEIRA", "FAMÍLIA", "CASAL", "ANIMAL", "QUARENTA", "POMBA", "RAMO", "OLIVEIRA"]
+        },
+        {
+          "titulo": "Torre de Babel",
+          "texto": "A Bíblia conta que, depois do dilúvio, todos falavam a mesma língua. Na cidade de Babel, as pessoas decidiram construir uma torre tão alta que chegasse ao céu. Deus então confundiu a língua deles, e ninguém mais se entendia. A obra parou, e o povo se espalhou pela terra.",
+          "palavras": ["BABEL", "TORRE", "CIDADE", "LÍNGUA", "CÉU", "ALTA", "OBRA", "POVO", "TERRA", "DILÚVIO"]
+        },
+        {
+          "titulo": "Abraão",
+          "texto": "Abraão é chamado de pai da fé. Deus pediu que ele deixasse sua terra e prometeu que sua família seria tão numerosa quanto as estrelas do céu. Já bem idosos, Abraão e sua esposa Sara tiveram um filho, Isaque, cujo nome quer dizer ele ri.",
+          "palavras": ["ABRAÃO", "PAI", "TERRA", "ESTRELAS", "CÉU", "SARA", "FILHO", "ISAQUE", "ESPOSA", "FAMÍLIA"]
+        },
+        {
+          "titulo": "José do Egito",
+          "texto": "José era um dos doze filhos de Jacó e ganhou do pai uma túnica colorida. Com inveja, os irmãos o venderam, e ele foi levado ao Egito. Lá, José explicou os sonhos do faraó sobre sete anos de fartura e sete de fome, e acabou se tornando governador.",
+          "palavras": ["JOSÉ", "JACÓ", "TÚNICA", "IRMÃOS", "EGITO", "SONHOS", "FARAÓ", "SETE", "FOME", "DOZE"]
+        },
+        {
+          "titulo": "Moisés no Nilo",
+          "texto": "Quando Moisés nasceu, o faraó do Egito tinha mandado tirar a vida dos meninos hebreus. Para salvá-lo, a mãe colocou o bebê num cesto e o deixou nas águas do rio Nilo. A filha do faraó encontrou o cesto e criou Moisés como seu filho, no palácio.",
+          "palavras": ["MOISÉS", "FARAÓ", "EGITO", "BEBÊ", "CESTO", "NILO", "RIO", "MÃE", "FILHA", "PALÁCIO"]
+        },
+        {
+          "titulo": "Travessia do Mar Vermelho",
+          "texto": "Moisés guiou o povo hebreu para fora do Egito. Quando chegaram ao Mar Vermelho, com o exército do faraó logo atrás, Moisés estendeu a mão e as águas se abriram. O povo atravessou pelo meio, em terra seca, e depois as águas voltaram ao lugar.",
+          "palavras": ["MOISÉS", "POVO", "MAR", "VERMELHO", "EGITO", "EXÉRCITO", "ÁGUAS", "MÃO", "SECA", "TERRA"]
+        },
+        {
+          "titulo": "Dez Mandamentos",
+          "texto": "No alto do monte Sinai, Moisés recebeu de Deus os Dez Mandamentos, escritos em duas tábuas de pedra. Entre eles estão honrar pai e mãe, não matar, não roubar e não dar falso testemunho. Até hoje, esses ensinamentos são lembrados por muitas famílias.",
+          "palavras": ["MONTE", "SINAI", "MOISÉS", "DEZ", "TÁBUAS", "PEDRA", "PAI", "MÃE", "HONRAR", "ROUBAR"]
+        },
+        {
+          "titulo": "Rute",
+          "texto": "Rute era uma moça moabita que ficou viúva. Em vez de voltar para sua terra, decidiu acompanhar a sogra, Noemi, até Belém, dizendo: o teu povo será o meu povo. Lá, trabalhou colhendo cevada e se casou com Boaz. Rute foi bisavó do rei Davi.",
+          "palavras": ["RUTE", "VIÚVA", "SOGRA", "NOEMI", "BELÉM", "POVO", "CEVADA", "BOAZ", "REI", "DAVI"]
+        },
+        {
+          "titulo": "Davi e Golias",
+          "texto": "Golias era um guerreiro gigante do exército filisteu, e todos tinham medo dele. Davi, um jovem pastor de ovelhas, aceitou o desafio. Sem armadura, levou apenas uma funda e cinco pedras lisas do riacho. Com uma única pedra, Davi derrubou o gigante.",
+          "palavras": ["GOLIAS", "DAVI", "GIGANTE", "PASTOR", "OVELHAS", "FUNDA", "CINCO", "PEDRAS", "RIACHO", "JOVEM"]
+        },
+        {
+          "titulo": "Rei Salomão",
+          "texto": "Salomão, filho do rei Davi, ficou famoso pela sabedoria. Conta a Bíblia que, quando Deus lhe ofereceu o que quisesse, ele pediu sabedoria para governar bem. Salomão construiu o grande templo de Jerusalém e escreveu muitos provérbios.",
+          "palavras": ["SALOMÃO", "REI", "DAVI", "FILHO", "TEMPLO", "BÍBLIA", "GRANDE", "SABEDORIA", "JERUSALÉM", "PROVÉRBIOS"]
+        },
+        {
+          "titulo": "Ester",
+          "texto": "Ester era uma jovem judia que se tornou rainha da Pérsia. Quando um conselheiro do rei planejou acabar com o povo judeu, Ester teve coragem: foi falar com o rei sem ser chamada, o que era muito perigoso. Assim, ela salvou o seu povo.",
+          "palavras": ["ESTER", "JOVEM", "JUDIA", "RAINHA", "PÉRSIA", "REI", "POVO", "JUDEU", "CORAGEM", "SALVOU"]
+        },
+        {
+          "titulo": "Jonas e o grande peixe",
+          "texto": "Deus mandou Jonas pregar na cidade de Nínive, mas ele fugiu de navio para o outro lado. No mar, veio uma grande tempestade, e Jonas foi lançado às águas. Um grande peixe o engoliu, e ele passou três dias e três noites na barriga do peixe.",
+          "palavras": ["JONAS", "NÍNIVE", "NAVIO", "MAR", "PEIXE", "TRÊS", "DIAS", "BARRIGA", "CIDADE", "TEMPESTADE"]
+        },
+        {
+          "titulo": "Daniel na cova dos leões",
+          "texto": "Daniel orava a Deus três vezes por dia, mesmo depois de uma lei proibir. Por isso, foi jogado numa cova cheia de leões. Na manhã seguinte, o rei correu até lá e encontrou Daniel vivo: os leões não tinham feito nenhum mal a ele.",
+          "palavras": ["DANIEL", "ORAVA", "TRÊS", "LEI", "COVA", "LEÕES", "REI", "MANHÃ", "VIVO", "MAL"]
+        },
+        {
+          "titulo": "Nascimento de Jesus",
+          "texto": "Maria e José viajaram até Belém para um recenseamento. Como não havia lugar para eles na hospedaria, o menino Jesus foi deitado numa manjedoura, o cocho onde os animais comiam. Pastores que cuidavam dos rebanhos foram avisados por anjos e vieram visitar o menino.",
+          "palavras": ["MARIA", "JOSÉ", "BELÉM", "JESUS", "LUGAR", "MANJEDOURA", "ANIMAIS", "PASTORES", "ANJOS", "MENINO"]
+        },
+        {
+          "titulo": "Os Reis Magos",
+          "texto": "Os magos vieram do Oriente seguindo uma estrela até encontrar o menino Jesus. Eles levaram presentes: ouro, incenso e mirra. A Bíblia não diz quantos eram, mas a tradição fala em três, chamados Gaspar, Belchior e Baltasar. O Dia de Reis é em 6 de janeiro.",
+          "palavras": ["MAGOS", "ORIENTE", "ESTRELA", "JESUS", "OURO", "INCENSO", "MIRRA", "TRÊS", "GASPAR", "REIS"]
+        },
+        {
+          "titulo": "Bodas de Caná",
+          "texto": "Jesus, sua mãe Maria e os discípulos foram convidados para um casamento em Caná. No meio da festa, o vinho acabou. Jesus mandou encher seis talhas de pedra com água, e a água virou vinho. Foi o primeiro milagre de Jesus contado no Evangelho de João.",
+          "palavras": ["JESUS", "MARIA", "CANÁ", "FESTA", "VINHO", "SEIS", "PEDRA", "ÁGUA", "MILAGRE", "CASAMENTO"]
+        },
+        {
+          "titulo": "Multiplicação dos pães",
+          "texto": "Uma grande multidão seguia Jesus para ouvi-lo, e já era tarde. Um menino tinha apenas cinco pães e dois peixes. Jesus agradeceu, partiu os pães, e todos comeram até ficar satisfeitos. Ainda sobraram doze cestos cheios. Cerca de cinco mil homens estavam ali.",
+          "palavras": ["JESUS", "MENINO", "CINCO", "PÃES", "DOIS", "PEIXES", "DOZE", "CESTOS", "MIL", "MULTIDÃO"]
+        },
+        {
+          "titulo": "O Bom Samaritano",
+          "texto": "Jesus contou a história de um homem que foi assaltado e deixado ferido na estrada. Um sacerdote passou e não parou. Um levita também seguiu em frente. Mas um samaritano, que era estrangeiro, cuidou dos ferimentos, levou o homem a uma hospedaria e pagou por tudo.",
+          "palavras": ["JESUS", "HOMEM", "FERIDO", "ESTRADA", "LEVITA", "SAMARITANO", "SACERDOTE", "HISTÓRIA", "PAGOU", "TUDO"]
+        }
+      ]
+    },
+    {
+      "nome": "Alimentos do Brasil",
+      "temas": [
+        {
+          "titulo": "Mandioca",
+          "texto": "A mandioca já era cultivada pelos indígenas muito antes da chegada dos portugueses. Dela se faz farinha, polvilho e tapioca. Em cada região tem um nome: aipim, macaxeira ou mandioca. A raiz aguenta bem a seca e alimenta milhões de pessoas.",
+          "palavras": ["MANDIOCA", "FARINHA", "POLVILHO", "TAPIOCA", "AIPIM", "NOME", "RAIZ", "SECA", "CADA", "MACAXEIRA"]
+        },
+        {
+          "titulo": "Açaí",
+          "texto": "O açaí é o fruto roxo de uma palmeira da Amazônia. No Pará, ele é comido tradicionalmente com peixe e farinha, sem açúcar. No resto do Brasil, ficou famoso gelado, na tigela, com banana e granola. Do açaizeiro também se tira o palmito.",
+          "palavras": ["AÇAÍ", "FRUTO", "ROXO", "PALMEIRA", "PARÁ", "PEIXE", "FARINHA", "TIGELA", "BANANA", "PALMITO"]
+        },
+        {
+          "titulo": "Cupuaçu",
+          "texto": "O cupuaçu é um parente do cacau que nasce na Amazônia. A fruta tem casca dura e marrom e uma polpa branca e perfumada, usada em sucos, sorvetes, cremes e doces. Das sementes se faz o cupulate, um tipo de chocolate.",
+          "palavras": ["CUPUAÇU", "CACAU", "FRUTA", "CASCA", "POLPA", "BRANCA", "SUCOS", "CREMES", "DOCES", "CUPULATE"]
+        },
+        {
+          "titulo": "Guaraná",
+          "texto": "O guaraná nasce de um cipó da Amazônia. Aberta, a fruta parece um olho: semente preta, envolvida por uma parte branca, dentro da casca vermelha. Uma lenda do povo Sateré-Mawé conta essa origem. A semente tem muita cafeína e virou um refrigerante famoso.",
+          "palavras": ["GUARANÁ", "CIPÓ", "FRUTA", "OLHO", "PRETA", "CASCA", "LENDA", "POVO", "SEMENTE", "CAFEÍNA"]
+        },
+        {
+          "titulo": "Caju",
+          "texto": "O caju é nativo do Nordeste brasileiro. A parte macia e suculenta é um pseudofruto; o fruto de verdade é a castanha, que precisa ser torrada antes de comer. Do caju se faz suco, doce e cajuína, uma bebida típica do Piauí.",
+          "palavras": ["CAJU", "MACIA", "FRUTO", "CASTANHA", "SUCO", "DOCE", "CAJUÍNA", "PIAUÍ", "NORDESTE", "TORRADA"]
+        },
+        {
+          "titulo": "Jabuticaba",
+          "texto": "A jabuticaba é uma fruta brasileira que nasce grudada no tronco da árvore, e não nas pontas dos galhos. É preta por fora e branca por dentro. Estraga rápido depois de colhida, por isso quase não aparece longe da roça. Vira geleia, licor e até vinho.",
+          "palavras": ["FRUTA", "TRONCO", "ÁRVORE", "GALHOS", "PRETA", "BRANCA", "ROÇA", "GELEIA", "LICOR", "VINHO"]
+        },
+        {
+          "titulo": "Pequi",
+          "texto": "O pequi é um fruto amarelo típico do Cerrado, muito usado em Goiás e no norte de Minas. O arroz com pequi é um prato famoso por lá. Mas atenção: o caroço tem espinhos finos por dentro, então se rói a polpa com cuidado, sem morder.",
+          "palavras": ["PEQUI", "FRUTO", "AMARELO", "CERRADO", "GOIÁS", "MINAS", "ARROZ", "PRATO", "CAROÇO", "POLPA"]
+        },
+        {
+          "titulo": "Castanha-do-pará",
+          "texto": "A castanha-do-pará nasce numa das árvores mais altas da Amazônia, que pode passar de cinquenta metros. As castanhas ficam dentro de um ouriço duro como pedra. Quem planta essa árvore é a cutia, que enterra as sementes e esquece algumas delas.",
+          "palavras": ["CASTANHA", "PARÁ", "ÁRVORES", "ALTAS", "METROS", "OURIÇO", "PEDRA", "CUTIA", "SEMENTES", "AMAZÔNIA"]
+        },
+        {
+          "titulo": "Milho",
+          "texto": "O milho foi domesticado no México há milhares de anos e chegou ao Brasil bem antes de Cabral. Aqui ele virou pamonha, curau, cuscuz, canjica e pipoca. Nas festas juninas, o milho é o rei da mesa, assado ou cozido na espiga.",
+          "palavras": ["MILHO", "MÉXICO", "CABRAL", "PAMONHA", "CURAU", "CUSCUZ", "PIPOCA", "FESTAS", "MESA", "ESPIGA"]
+        },
+        {
+          "titulo": "Feijão",
+          "texto": "O Brasil é um dos maiores produtores e consumidores de feijão do mundo. Cada região tem o seu preferido: o carioca no Sudeste, o preto no Rio e no Sul, o fradinho e o de corda no Nordeste. Junto com o arroz, forma a dupla mais famosa do prato brasileiro.",
+          "palavras": ["FEIJÃO", "MUNDO", "CARIOCA", "PRETO", "SUL", "FRADINHO", "CORDA", "ARROZ", "DUPLA", "PRATO"]
+        },
+        {
+          "titulo": "Cana-de-açúcar",
+          "texto": "A cana-de-açúcar chegou ao Brasil com os portugueses e, nos tempos da colônia, foi a maior riqueza do país, com os engenhos do Nordeste. Dela se faz açúcar, melado, rapadura e cachaça. Hoje também vira etanol, o combustível dos carros.",
+          "palavras": ["CANA", "AÇÚCAR", "COLÔNIA", "ENGENHOS", "MELADO", "RAPADURA", "CACHAÇA", "ETANOL", "CARROS", "PAÍS"]
+        },
+        {
+          "titulo": "Café",
+          "texto": "O café chegou ao Brasil em 1727, trazido da Guiana Francesa para o Pará. Depois se espalhou pelo Rio, São Paulo e Minas, e por muito tempo foi o principal produto do país. Hoje o Brasil é o maior produtor de café do mundo, e o cafezinho é sinal de boas-vindas.",
+          "palavras": ["CAFÉ", "PARÁ", "RIO", "PAULO", "MINAS", "PAÍS", "MUNDO", "PRODUTOR", "CAFEZINHO", "GUIANA"]
+        },
+        {
+          "titulo": "Cacau",
+          "texto": "O cacau nasce na Amazônia, e na Bahia virou riqueza, como contam os livros de Jorge Amado. Os frutos crescem grudados no tronco. Dentro deles há sementes envolvidas numa polpa branca e docinha. Secas e torradas, as sementes viram chocolate.",
+          "palavras": ["CACAU", "BAHIA", "LIVROS", "JORGE", "AMADO", "FRUTOS", "TRONCO", "POLPA", "SEMENTES", "CHOCOLATE"]
+        },
+        {
+          "titulo": "Erva-mate",
+          "texto": "A erva-mate é uma árvore nativa do Sul do Brasil. Com as folhas secas e moídas, os gaúchos preparam o chimarrão, tomado bem quente numa cuia, com uma bomba de metal. No Mato Grosso do Sul, é comum o tereré, feito com água gelada.",
+          "palavras": ["ERVA", "MATE", "FOLHAS", "GAÚCHOS", "CHIMARRÃO", "CUIA", "BOMBA", "METAL", "TERERÉ", "GELADA"]
+        },
+        {
+          "titulo": "Maracujá",
+          "texto": "O Brasil é o maior produtor de maracujá do mundo. A fruta nasce de uma trepadeira com uma flor muito bonita e diferente, chamada flor-da-paixão. O suco de maracujá tem fama de acalmar, e a fruta também vira mousse, doce e sorvete.",
+          "palavras": ["BRASIL", "MUNDO", "FRUTA", "FLOR", "PAIXÃO", "SUCO", "DOCE", "MOUSSE", "SORVETE", "TREPADEIRA"]
+        },
+        {
+          "titulo": "Feijoada",
+          "texto": "Muita gente ouviu que a feijoada nasceu nas senzalas, com as sobras das carnes. Mas pesquisadores dizem que pratos de feijão com carnes já existiam em Portugal. No Brasil, ganhou o feijão-preto, a couve, a farofa e a laranja, e virou prato de sábado.",
+          "palavras": ["FEIJOADA", "SENZALAS", "CARNES", "PORTUGAL", "FEIJÃO", "PRETO", "COUVE", "GENTE", "SOBRAS", "SÁBADO"]
+        },
+        {
+          "titulo": "Brigadeiro",
+          "texto": "Segundo a história mais conhecida, o brigadeiro homenageia o brigadeiro Eduardo Gomes, candidato a presidente em 1945. Suas apoiadoras vendiam o docinho para arrecadar dinheiro para a campanha. Ele perdeu a eleição, mas o doce ganhou o Brasil.",
+          "palavras": ["DOCE", "DOCINHO", "EDUARDO", "GOMES", "DINHEIRO", "CAMPANHA", "ELEIÇÃO", "PERDEU", "BRASIL", "GANHOU"]
+        },
+        {
+          "titulo": "Acarajé",
+          "texto": "O acarajé é um bolinho de feijão-fradinho frito no azeite de dendê, servido com vatapá, caruru e camarão. Tem origem africana e é ligado às baianas de acarajé, com suas roupas brancas. É a comida de rua mais famosa da Bahia.",
+          "palavras": ["BOLINHO", "FEIJÃO", "FRADINHO", "DENDÊ", "VATAPÁ", "CARURU", "CAMARÃO", "RUA", "BAHIA", "ROUPAS"]
+        },
+        {
+          "titulo": "Pão de queijo",
+          "texto": "O pão de queijo é o orgulho de Minas Gerais. A massa leva polvilho, que vem da mandioca, em vez de farinha de trigo. Por isso ele fica crocante por fora e macio por dentro. Combina com um cafezinho no meio da tarde.",
+          "palavras": ["PÃO", "QUEIJO", "MINAS", "MASSA", "POLVILHO", "MANDIOCA", "TRIGO", "MACIO", "CAFEZINHO", "TARDE"]
+        },
+        {
+          "titulo": "Pinhão",
+          "texto": "O pinhão é a semente da araucária, árvore símbolo do Sul do Brasil. Ele amadurece no outono e no inverno, e é comido cozido ou assado na chapa do fogão a lenha. Na serra, vira paçoca de pinhão. A gralha-azul ajuda a plantar novas araucárias.",
+          "palavras": ["PINHÃO", "SEMENTE", "SUL", "OUTONO", "INVERNO", "CHAPA", "FOGÃO", "LENHA", "SERRA", "GRALHA"]
+        }
+      ]
+    },
+    {
+      "nome": "Animais do Brasil",
+      "temas": [
+        {
+          "titulo": "Onça-pintada",
+          "texto": "A onça-pintada é o maior felino das Américas. Diferente de muitos gatos, ela adora água e nada muito bem. Sua mordida é tão forte que consegue quebrar o casco de tartarugas. Cada onça tem pintas diferentes, como se fosse uma impressão digital.",
+          "palavras": ["ONÇA", "PINTADA", "FELINO", "GATOS", "ÁGUA", "NADA", "MORDIDA", "FORTE", "CASCO", "PINTAS"]
+        },
+        {
+          "titulo": "Arara-azul",
+          "texto": "A arara-azul é o maior papagaio do mundo e pode medir cerca de um metro da cabeça à ponta da cauda. Vive no Pantanal e se alimenta de cocos de palmeira, que quebra com o bico forte. Ela quase desapareceu, mas foi salva por projetos de proteção.",
+          "palavras": ["ARARA", "AZUL", "MAIOR", "METRO", "CAUDA", "PANTANAL", "COCOS", "PALMEIRA", "BICO", "SALVA"]
+        },
+        {
+          "titulo": "Tucano",
+          "texto": "O tucano tem um bico enorme e colorido, mas muito leve, porque por dentro parece uma esponja. O bico ajuda a pegar frutas nas pontas dos galhos e também a soltar o calor do corpo nos dias quentes. Ele dorme com o bico escondido nas costas.",
+          "palavras": ["TUCANO", "BICO", "LEVE", "ESPONJA", "FRUTAS", "GALHOS", "CALOR", "CORPO", "DORME", "COSTAS"]
+        },
+        {
+          "titulo": "Mico-leão-dourado",
+          "texto": "O mico-leão-dourado vive só na Mata Atlântica do Rio de Janeiro. Tem pelo laranja brilhante e uma juba parecida com a de um leão. Quase foi extinto, mas graças à proteção da floresta voltou a crescer. Ele aparece na nota de vinte reais.",
+          "palavras": ["MICO", "LEÃO", "DOURADO", "MATA", "PELO", "LARANJA", "JUBA", "FLORESTA", "NOTA", "REAIS"]
+        },
+        {
+          "titulo": "Capivara",
+          "texto": "A capivara é o maior roedor do mundo e pode pesar mais de cinquenta quilos. Vive em grupos perto de rios e lagos, e é ótima nadadora: consegue ficar alguns minutos debaixo d'água. É tão calma que outros animais e aves costumam descansar em cima dela.",
+          "palavras": ["ROEDOR", "MUNDO", "QUILOS", "GRUPOS", "RIOS", "LAGOS", "NADADORA", "MINUTOS", "CALMA", "AVES"]
+        },
+        {
+          "titulo": "Tamanduá-bandeira",
+          "texto": "O tamanduá-bandeira não tem dentes. Ele usa as garras fortes para abrir cupinzeiros e uma língua comprida e pegajosa, de uns sessenta centímetros, para pegar formigas e cupins. Pode comer milhares deles por dia. A cauda peluda parece uma bandeira.",
+          "palavras": ["DENTES", "GARRAS", "LÍNGUA", "SESSENTA", "FORMIGAS", "CUPINS", "MILHARES", "DIA", "CAUDA", "BANDEIRA"]
+        },
+        {
+          "titulo": "Boto-cor-de-rosa",
+          "texto": "O boto-cor-de-rosa vive nos rios da Amazônia e é o maior golfinho de água doce. Quanto mais velho, mais rosado ele fica. Segundo uma lenda, em noites de festa o boto vira um moço bonito, de chapéu branco, para encantar as moças da beira do rio.",
+          "palavras": ["BOTO", "ROSA", "RIOS", "GOLFINHO", "DOCE", "LENDA", "FESTA", "MOÇO", "CHAPÉU", "MOÇAS"]
+        },
+        {
+          "titulo": "Peixe-boi",
+          "texto": "O peixe-boi não é peixe nem boi: é um mamífero que vive na água e respira ar. Calmo e lento, pode passar de trezentos quilos e come muitas plantas aquáticas por dia. No Brasil há o peixe-boi da Amazônia e o marinho, que vive no litoral do Nordeste.",
+          "palavras": ["PEIXE", "BOI", "MAMÍFERO", "ÁGUA", "CALMO", "LENTO", "QUILOS", "PLANTAS", "MARINHO", "LITORAL"]
+        },
+        {
+          "titulo": "Jacaré-do-pantanal",
+          "texto": "O jacaré-do-pantanal vive em rios, lagoas e áreas alagadas. A temperatura do ninho decide se os filhotes serão machos ou fêmeas. A mãe protege os ovos e, quando os filhotes chamam de dentro da casca, ajuda a abrir o ninho e leva os pequenos para a água.",
+          "palavras": ["JACARÉ", "PANTANAL", "RIOS", "LAGOAS", "NINHO", "FILHOTES", "MACHOS", "FÊMEAS", "MÃE", "OVOS"]
+        },
+        {
+          "titulo": "Lobo-guará",
+          "texto": "O lobo-guará tem pernas longas, pelo avermelhado e orelhas grandes. Apesar do nome, não é um lobo de verdade e vive sozinho no Cerrado. Come pequenos animais e muitas frutas, principalmente a lobeira, a fruta-do-lobo. Ele aparece na nota de duzentos reais.",
+          "palavras": ["LOBO", "GUARÁ", "PERNAS", "PELO", "ORELHAS", "CERRADO", "FRUTAS", "LOBEIRA", "NOTA", "REAIS"]
+        },
+        {
+          "titulo": "Tatu-bola",
+          "texto": "O tatu-bola tem uma carapaça tão bem encaixada que consegue se fechar por inteiro, como uma bola. Assim, fica protegido dos predadores. Ele vive na Caatinga e no Cerrado e foi escolhido como mascote da Copa do Mundo de 2014, no Brasil, com o nome de Fuleco.",
+          "palavras": ["TATU", "BOLA", "CARAPAÇA", "CAATINGA", "CERRADO", "MASCOTE", "COPA", "MUNDO", "NOME", "FULECO"]
+        },
+        {
+          "titulo": "Bicho-preguiça",
+          "texto": "O bicho-preguiça passa quase a vida toda pendurado nas árvores e se move muito devagar. Desce ao chão mais ou menos uma vez por semana, só para fazer suas necessidades. Seu pelo é tão parado que nele crescem algas, que dão um tom esverdeado e ajudam a camuflar.",
+          "palavras": ["BICHO", "PREGUIÇA", "VIDA", "ÁRVORES", "DEVAGAR", "CHÃO", "SEMANA", "PELO", "ALGAS", "TOM"]
+        },
+        {
+          "titulo": "Quati",
+          "texto": "O quati é parente do guaxinim e tem um focinho comprido e muito sensível, que usa para fuçar o chão em busca de insetos e frutas. Anda com a cauda listrada sempre para cima. Nas Cataratas do Iguaçu, eles são famosos por pegar o lanche dos turistas.",
+          "palavras": ["QUATI", "FOCINHO", "CHÃO", "INSETOS", "FRUTAS", "CAUDA", "CATARATAS", "IGUAÇU", "LANCHE", "TURISTAS"]
+        },
+        {
+          "titulo": "Ema",
+          "texto": "A ema é a maior ave do Brasil e pode passar de um metro e meio de altura. Ela não voa, mas corre muito rápido pelos campos. Quem choca os ovos e cuida dos filhotes é o macho. Num só ninho podem estar ovos de várias fêmeas.",
+          "palavras": ["EMA", "AVE", "METRO", "VOA", "CORRE", "CAMPOS", "OVOS", "FILHOTES", "MACHO", "NINHO"]
+        },
+        {
+          "titulo": "Sabiá-laranjeira",
+          "texto": "O sabiá-laranjeira é a ave símbolo do Brasil. Tem a barriga cor de ferrugem e um canto lindo, que anuncia a primavera. Ele é lembrado no famoso poema Canção do Exílio, de Gonçalves Dias: Minha terra tem palmeiras, onde canta o sabiá.",
+          "palavras": ["SABIÁ", "AVE", "BARRIGA", "CANTO", "PRIMAVERA", "POEMA", "TERRA", "PALMEIRAS", "GONÇALVES", "DIAS"]
+        },
+        {
+          "titulo": "João-de-barro",
+          "texto": "O joão-de-barro constrói sua casa com barro, palha e esterco, carregando bolinhas no bico. O ninho parece um forninho e tem uma parede dentro, que protege os filhotes. O casal trabalha junto e pode levar semanas para terminar a obra.",
+          "palavras": ["JOÃO", "BARRO", "CASA", "PALHA", "BICO", "NINHO", "PAREDE", "CASAL", "SEMANAS", "OBRA"]
+        },
+        {
+          "titulo": "Anta",
+          "texto": "A anta é o maior mamífero terrestre do Brasil e pode pesar mais de duzentos quilos. Tem uma pequena tromba, que usa para pegar folhas e frutos. Ao comer frutas e espalhar as sementes pela mata, ajuda a plantar a floresta. Por isso é chamada de jardineira.",
+          "palavras": ["ANTA", "MAIOR", "QUILOS", "TROMBA", "FOLHAS", "FRUTOS", "SEMENTES", "MATA", "FLORESTA", "JARDINEIRA"]
+        },
+        {
+          "titulo": "Sucuri",
+          "texto": "A sucuri, ou anaconda, é uma das maiores cobras do mundo e vive em rios e brejos. Ela não tem veneno: enrola o corpo na presa e aperta. Passa muito tempo na água, com só os olhos e o nariz para fora. Depois de uma grande refeição, pode ficar semanas sem comer.",
+          "palavras": ["SUCURI", "COBRAS", "MUNDO", "RIOS", "VENENO", "CORPO", "PRESA", "OLHOS", "NARIZ", "SEMANAS"]
+        },
+        {
+          "titulo": "Pirarucu",
+          "texto": "O pirarucu é um dos maiores peixes de água doce do mundo e pode passar de dois metros. Vive na Amazônia e precisa subir à superfície para respirar ar. Suas escamas são tão duras que são usadas como lixa e em artesanato. A carne é chamada de bacalhau da Amazônia.",
+          "palavras": ["PIRARUCU", "PEIXES", "DOCE", "MUNDO", "METROS", "ESCAMAS", "DURAS", "LIXA", "CARNE", "BACALHAU"]
+        },
+        {
+          "titulo": "Seriema",
+          "texto": "A seriema vive no Cerrado e tem um topete de penas na testa. Seu canto é tão alto que se ouve de longe, e muitos dizem que parece uma risada. Ela prefere correr a voar. Come insetos, lagartos e até cobras, que bate contra o chão antes de engolir.",
+          "palavras": ["SERIEMA", "CERRADO", "TOPETE", "PENAS", "TESTA", "CANTO", "RISADA", "VOAR", "COBRAS", "CHÃO"]
+        }
+      ]
+    },
+    {
+      "nome": "Países do mundo",
+      "temas": [
+        {
+          "titulo": "Japão",
+          "texto": "O Japão é formado por milhares de ilhas. Lá, o trem-bala passa de trezentos quilômetros por hora e quase nunca atrasa. O monte Fuji, um vulcão, é o ponto mais alto do país. O Brasil tem a maior comunidade japonesa fora do Japão.",
+          "palavras": ["JAPÃO", "ILHAS", "TREM", "BALA", "HORA", "MONTE", "FUJI", "VULCÃO", "PAÍS", "BRASIL"]
+        },
+        {
+          "titulo": "China",
+          "texto": "A China é um dos países com mais habitantes do mundo. Lá foram inventados o papel, a bússola e a pólvora. A Grande Muralha tem milhares de quilômetros e foi construída ao longo de séculos para proteger o império dos invasores.",
+          "palavras": ["CHINA", "PAÍSES", "MUNDO", "PAPEL", "BÚSSOLA", "PÓLVORA", "GRANDE", "MURALHA", "SÉCULOS", "IMPÉRIO"]
+        },
+        {
+          "titulo": "Índia",
+          "texto": "A Índia é o país com mais habitantes do mundo, mais de um bilhão e quatrocentos milhões. Lá se falam centenas de línguas. Para os hindus, a vaca é um animal sagrado. O Taj Mahal, um monumento de mármore branco, foi feito por um imperador em homenagem à esposa.",
+          "palavras": ["ÍNDIA", "PAÍS", "MUNDO", "LÍNGUAS", "VACA", "SAGRADO", "TAJ", "MAHAL", "MÁRMORE", "ESPOSA"]
+        },
+        {
+          "titulo": "Egito",
+          "texto": "No Egito ficam as pirâmides de Gizé, construídas há mais de quatro mil anos. O rio Nilo atravessa o deserto e foi ele que permitiu a vida e a agricultura na região. Os antigos egípcios escreviam com desenhos, os hieróglifos.",
+          "palavras": ["EGITO", "GIZÉ", "MIL", "ANOS", "RIO", "NILO", "VIDA", "DESERTO", "PIRÂMIDES", "DESENHOS"]
+        },
+        {
+          "titulo": "Itália",
+          "texto": "A Itália tem o formato de uma bota. Foi lá que nasceu a pizza, na cidade de Nápoles. Roma, a capital, guarda o Coliseu, uma arena com quase dois mil anos. Muitos brasileiros têm avós e bisavós italianos.",
+          "palavras": ["ITÁLIA", "BOTA", "PIZZA", "CIDADE", "NÁPOLES", "ROMA", "CAPITAL", "COLISEU", "ARENA", "ANOS"]
+        },
+        {
+          "titulo": "Portugal",
+          "texto": "Portugal fica na ponta oeste da Europa, de frente para o oceano Atlântico. Dali partiram as grandes navegações, e em 1500 a frota de Pedro Álvares Cabral chegou ao Brasil. O fado é a música típica do país, e o pastel de nata é seu doce famoso.",
+          "palavras": ["EUROPA", "OCEANO", "FROTA", "CABRAL", "BRASIL", "FADO", "MÚSICA", "PAÍS", "PASTEL", "NATA"]
+        },
+        {
+          "titulo": "França",
+          "texto": "A França é um dos países mais visitados do mundo. Em Paris fica a Torre Eiffel, feita de ferro para uma grande exposição em 1889. Os franceses são famosos pelos queijos, pelo pão baguete e pelos vinhos. O Brasil faz fronteira com a França pela Guiana Francesa.",
+          "palavras": ["FRANÇA", "MUNDO", "PARIS", "TORRE", "FERRO", "QUEIJOS", "PÃO", "BAGUETE", "VINHOS", "GUIANA"]
+        },
+        {
+          "titulo": "Grécia",
+          "texto": "A Grécia é chamada de berço da civilização ocidental. Lá nasceram os Jogos Olímpicos, a democracia e grandes filósofos, como Sócrates e Platão. O país tem milhares de ilhas, casinhas brancas com janelas azuis e muitas oliveiras, de onde vem o azeite.",
+          "palavras": ["GRÉCIA", "JOGOS", "SÓCRATES", "PLATÃO", "PAÍS", "ILHAS", "BRANCAS", "AZUIS", "OLIVEIRAS", "AZEITE"]
+        },
+        {
+          "titulo": "Rússia",
+          "texto": "A Rússia é o maior país do mundo e fica entre a Europa e a Ásia. É tão grande que tem onze fusos horários. A Ferrovia Transiberiana cruza o país em cerca de uma semana de viagem. As famosas bonecas matrioscas guardam uma dentro da outra.",
+          "palavras": ["RÚSSIA", "MAIOR", "PAÍS", "MUNDO", "EUROPA", "ÁSIA", "ONZE", "FUSOS", "SEMANA", "BONECAS"]
+        },
+        {
+          "titulo": "Israel",
+          "texto": "Israel é um país pequeno no Oriente Médio, onde ficam lugares citados na Bíblia, como Nazaré e o mar da Galileia. O mar Morto é tão salgado que as pessoas boiam sem esforço. Suas margens são o ponto mais baixo de terra firme do planeta.",
+          "palavras": ["ISRAEL", "PAÍS", "BÍBLIA", "NAZARÉ", "MAR", "MORTO", "BOIAM", "PONTO", "BAIXO", "PLANETA"]
+        },
+        {
+          "titulo": "México",
+          "texto": "O México é a terra dos antigos maias e astecas, que construíram pirâmides e cidades enormes. Foi lá que o milho foi domesticado, e os astecas já tomavam uma bebida de cacau. O país é conhecido pelos tacos, pela música dos mariachis e pelo Dia dos Mortos.",
+          "palavras": ["MÉXICO", "MAIAS", "ASTECAS", "PIRÂMIDES", "MILHO", "BEBIDA", "CACAU", "PAÍS", "TACOS", "MORTOS"]
+        },
+        {
+          "titulo": "Argentina",
+          "texto": "A Argentina é vizinha do Brasil e grande rival no futebol. É a terra do tango, dança nascida em Buenos Aires. Lá fica o Aconcágua, a montanha mais alta das Américas. Os argentinos adoram churrasco, que chamam de assado, e doce de leite.",
+          "palavras": ["BRASIL", "TANGO", "DANÇA", "BUENOS", "AIRES", "MONTANHA", "ALTA", "ASSADO", "DOCE", "LEITE"]
+        },
+        {
+          "titulo": "Chile",
+          "texto": "O Chile é um país comprido e fininho, espremido entre a cordilheira dos Andes e o oceano Pacífico. No norte fica o deserto do Atacama, um dos lugares mais secos do mundo. Por causa do céu limpo, lá estão alguns dos maiores telescópios do planeta.",
+          "palavras": ["CHILE", "PAÍS", "ANDES", "OCEANO", "NORTE", "DESERTO", "ATACAMA", "SECOS", "MUNDO", "CÉU"]
+        },
+        {
+          "titulo": "Peru",
+          "texto": "No Peru ficam as ruínas de Machu Picchu, uma cidade inca construída no alto das montanhas, por volta de 1450. Os incas faziam muros de pedra tão bem encaixados que não cabe nem uma folha entre elas. A batata nasceu nos Andes, e lá existem milhares de tipos.",
+          "palavras": ["PERU", "CIDADE", "INCA", "MONTANHAS", "MUROS", "PEDRA", "FOLHA", "BATATA", "ANDES", "TIPOS"]
+        },
+        {
+          "titulo": "Estados Unidos",
+          "texto": "Os Estados Unidos têm cinquenta estados. Em Nova York fica a Estátua da Liberdade, presente da França em 1886. Foi de lá que saiu a primeira viagem de pessoas à Lua, em 1969. O país também é a terra do jazz e do cinema de Hollywood.",
+          "palavras": ["ESTADOS", "UNIDOS", "NOVA", "YORK", "FRANÇA", "VIAGEM", "LUA", "PAÍS", "JAZZ", "CINEMA"]
+        },
+        {
+          "titulo": "Canadá",
+          "texto": "O Canadá é o segundo maior país do mundo e tem mais lagos que qualquer outro. A folha do bordo, árvore de onde se tira um xarope doce, está na bandeira. Lá se falam duas línguas oficiais, inglês e francês, e os invernos são muito frios.",
+          "palavras": ["CANADÁ", "PAÍS", "MUNDO", "LAGOS", "FOLHA", "BORDO", "XAROPE", "BANDEIRA", "INGLÊS", "FRIOS"]
+        },
+        {
+          "titulo": "Austrália",
+          "texto": "A Austrália é tão grande que é ao mesmo tempo um país e um continente. Lá vivem animais que não existem em nenhum outro lugar, como o canguru e o coala. No litoral fica a Grande Barreira de Coral, tão extensa que pode ser vista do espaço.",
+          "palavras": ["PAÍS", "CONTINENTE", "ANIMAIS", "CANGURU", "COALA", "LITORAL", "GRANDE", "BARREIRA", "CORAL", "ESPAÇO"]
+        },
+        {
+          "titulo": "Noruega",
+          "texto": "A Noruega fica no norte da Europa. No verão, em algumas cidades o sol não se põe, e no inverno quase não aparece. O litoral é cheio de fiordes, braços de mar entre montanhas. No céu do inverno aparecem as luzes coloridas da aurora boreal.",
+          "palavras": ["NORUEGA", "NORTE", "EUROPA", "VERÃO", "SOL", "INVERNO", "FIORDES", "MAR", "LUZES", "AURORA"]
+        },
+        {
+          "titulo": "Holanda",
+          "texto": "A Holanda, ou Países Baixos, tem boa parte das terras abaixo do nível do mar, protegidas por diques. Os moinhos de vento ajudavam a tirar a água. O país é famoso pelas tulipas, pelos queijos e pelas bicicletas: lá há mais bicicletas que gente.",
+          "palavras": ["HOLANDA", "TERRAS", "MAR", "DIQUES", "MOINHOS", "VENTO", "ÁGUA", "PAÍS", "TULIPAS", "QUEIJOS"]
+        },
+        {
+          "titulo": "África do Sul",
+          "texto": "A África do Sul fica no extremo sul do continente africano e tem três capitais. Lá viveu Nelson Mandela, que passou vinte e sete anos preso por lutar contra o apartheid e depois se tornou presidente. O país é famoso pelos safáris, com leões, elefantes e girafas.",
+          "palavras": ["ÁFRICA", "SUL", "TRÊS", "NELSON", "MANDELA", "ANOS", "PRESO", "SAFÁRIS", "LEÕES", "GIRAFAS"]
+        }
+      ]
+    },
+    {
+      "nome": "Animais do mundo",
       "temas": [
         {
           "titulo": "Urso-polar",
@@ -13,109 +433,624 @@
           "palavras": ["URSO", "POLAR", "ÁRTICO", "GELO", "MAR", "NADADOR", "PELE", "PRETA", "CALOR", "SOL"]
         },
         {
-          "titulo": "Beija-flor",
-          "texto": "Um beija-flor que vive em Cuba é a menor ave do mundo: pesa cerca de dois gramas. Ele bate as asas tão rápido que consegue ficar parado no ar. Para ter energia, visita centenas de flores por dia em busca de néctar.",
-          "palavras": ["CUBA", "AVE", "MUNDO", "ASAS", "RÁPIDO", "PARADO", "FLORES", "NÉCTAR", "GRAMAS", "ENERGIA"]
-        },
-        {
-          "titulo": "Tartaruga-marinha",
-          "texto": "As tartarugas marinhas vivem no mar, mas as fêmeas voltam à praia para botar os ovos na areia. Muitas voltam para a mesma praia onde nasceram, mesmo depois de muitos anos.",
-          "palavras": ["TARTARUGAS", "MAR", "PRAIA", "OVOS", "AREIA", "FÊMEAS", "ANOS", "NASCERAM", "MESMA"]
+          "titulo": "Pinguins",
+          "texto": "O pinguim-imperador vive na Antártida e é o maior pinguim do mundo. No inverno, o pai fica meses de pé, sem comer, com o ovo apoiado nos pés para mantê-lo quente. Já o pinguim-de-magalhães, menor, às vezes aparece nas praias do Sul do Brasil no inverno.",
+          "palavras": ["PINGUIM", "ANTÁRTIDA", "MAIOR", "MUNDO", "INVERNO", "PAI", "MESES", "OVO", "PRAIAS", "SUL"]
         },
         {
           "titulo": "Golfinho",
           "texto": "Os golfinhos respiram ar, como nós. Eles dormem com metade do cérebro de cada vez, para não se esquecerem de subir e respirar. Cada golfinho tem um assobio próprio, que funciona como um nome.",
-          "palavras": ["GOLFINHOS", "CÉREBRO", "ASSOBIO", "NOME", "SUBIR", "DORMEM", "METADE", "NÓS", "RESPIRAR"]
-        }
-      ]
-    },
-    {
-      "nome": "Frutas",
-      "temas": [
-        {
-          "titulo": "Banana",
-          "texto": "A bananeira não é uma árvore: é uma erva gigante, sem tronco de madeira. Cada cacho pode ter mais de cem bananas. A fruta é rica em potássio, que faz bem para os músculos.",
-          "palavras": ["ERVA", "ÁRVORE", "CACHO", "TRONCO", "MADEIRA", "CEM", "FRUTA", "RICA", "BANANAS", "MÚSCULOS"]
+          "palavras": ["GOLFINHOS", "CÉREBRO", "ASSOBIO", "NOME", "SUBIR", "DORMEM", "METADE", "NÓS", "RESPIRAR", "CADA"]
         },
         {
-          "titulo": "Caju",
-          "texto": "O caju que a gente come é, na verdade, um falso fruto. A fruta de verdade é a castanha, que fica pendurada embaixo. O Brasil é a terra natal do cajueiro, que gosta de sol e de calor.",
-          "palavras": ["CAJU", "FALSO", "FRUTO", "CASTANHA", "BRASIL", "TERRA", "SOL", "CALOR", "CAJUEIRO", "NATAL"]
+          "titulo": "Baleia-azul",
+          "texto": "A baleia-azul é o maior animal que já existiu na Terra, maior até que os dinossauros. Pode passar de trinta metros. Seu coração tem o tamanho de um carro pequeno. Mesmo sendo gigante, ela se alimenta de animais minúsculos, o krill, e come toneladas por dia.",
+          "palavras": ["BALEIA", "AZUL", "MAIOR", "TERRA", "METROS", "CORAÇÃO", "CARRO", "GIGANTE", "KRILL", "DIA"]
         },
         {
-          "titulo": "Laranja",
-          "texto": "A laranja veio da Ásia e chegou ao Brasil com os portugueses. Hoje o Brasil é o maior produtor de laranja do mundo, e boa parte da colheita vira suco.",
-          "palavras": ["LARANJA", "ÁSIA", "BRASIL", "SUCO", "MUNDO", "MAIOR", "HOJE", "PRODUTOR", "COLHEITA"]
+          "titulo": "Elefante",
+          "texto": "O elefante é o maior animal terrestre. A tromba é o nariz e o lábio juntos: serve para cheirar, beber água, pegar comida e até abraçar. Eles têm ótima memória e vivem em famílias lideradas pela fêmea mais velha. A gestação dura quase dois anos.",
+          "palavras": ["ELEFANTE", "TROMBA", "NARIZ", "LÁBIO", "ÁGUA", "COMIDA", "MEMÓRIA", "FAMÍLIAS", "FÊMEA", "ANOS"]
         },
         {
-          "titulo": "Abacaxi",
-          "texto": "O abacaxi nasce de uma planta baixa, perto do chão, e não em árvores. Cada planta leva mais de um ano para dar um único abacaxi. A coroa de folhas pode ser plantada para nascer um pé novo.",
-          "palavras": ["ABACAXI", "PLANTA", "CHÃO", "ANO", "COROA", "FOLHAS", "NOVO", "ÚNICO", "ÁRVORES", "BAIXA"]
-        }
-      ]
-    },
-    {
-      "nome": "Cores",
-      "temas": [
+          "titulo": "Girafa",
+          "texto": "A girafa é o animal mais alto do mundo e pode chegar a cinco metros. Seu pescoço é enorme, mas tem o mesmo número de ossos que o nosso: sete. A língua escura e comprida ajuda a pegar folhas entre os espinhos das acácias. Ela dorme pouco, às vezes em pé.",
+          "palavras": ["GIRAFA", "ALTO", "MUNDO", "CINCO", "METROS", "PESCOÇO", "OSSOS", "SETE", "LÍNGUA", "FOLHAS"]
+        },
         {
-          "titulo": "Por que o céu é azul?",
-          "texto": "O céu é azul porque a luz do sol se espalha no ar, e a cor azul se espalha mais que as outras. No fim da tarde, a luz atravessa mais ar e o céu fica laranja e vermelho.",
-          "palavras": ["CÉU", "AZUL", "LUZ", "SOL", "COR", "TARDE", "FIM", "LARANJA", "VERMELHO", "ESPALHA"]
+          "titulo": "Leão",
+          "texto": "O leão é o único felino que vive em grupo, chamado de bando. Quem mais caça são as leoas, trabalhando juntas. O rugido do leão pode ser ouvido a quilômetros de distância. Ele passa boa parte do dia descansando, às vezes mais de vinte horas.",
+          "palavras": ["LEÃO", "FELINO", "GRUPO", "BANDO", "LEOAS", "JUNTAS", "RUGIDO", "DIA", "VINTE", "HORAS"]
+        },
+        {
+          "titulo": "Tigre",
+          "texto": "O tigre é o maior felino do mundo e vive na Ásia. Cada tigre tem listras diferentes, e elas aparecem até na pele, por baixo do pelo. Diferente de muitos gatos, ele gosta de água e nada bem. Hoje restam poucos milhares de tigres na natureza.",
+          "palavras": ["TIGRE", "MAIOR", "FELINO", "MUNDO", "ÁSIA", "LISTRAS", "PELE", "PELO", "GATOS", "ÁGUA"]
+        },
+        {
+          "titulo": "Canguru",
+          "texto": "O canguru vive na Austrália e se locomove aos saltos, usando a cauda forte para se equilibrar. Pode pular mais de oito metros de uma vez. O filhote nasce do tamanho de um feijão e se arrasta até a bolsa da mãe, onde cresce por vários meses.",
+          "palavras": ["CANGURU", "SALTOS", "CAUDA", "FORTE", "OITO", "METROS", "FILHOTE", "FEIJÃO", "BOLSA", "MESES"]
+        },
+        {
+          "titulo": "Coala",
+          "texto": "O coala vive nas árvores da Austrália e se alimenta quase só de folhas de eucalipto. Essas folhas dão pouca energia, por isso ele dorme até vinte horas por dia. Apesar da aparência, não é um urso: é um marsupial, e o filhote cresce numa bolsa, como o canguru.",
+          "palavras": ["COALA", "ÁRVORES", "FOLHAS", "EUCALIPTO", "DORME", "VINTE", "HORAS", "URSO", "FILHOTE", "BOLSA"]
+        },
+        {
+          "titulo": "Panda",
+          "texto": "O panda-gigante vive nas montanhas da China e come quase só bambu, mais de dez quilos por dia. Para segurar os galhos, tem um osso no pulso que funciona como um polegar. O filhote nasce rosado, sem pelos e pesando só uns cem gramas.",
+          "palavras": ["PANDA", "MONTANHAS", "CHINA", "BAMBU", "QUILOS", "DIA", "OSSO", "PULSO", "POLEGAR", "FILHOTE"]
+        },
+        {
+          "titulo": "Camelo",
+          "texto": "O camelo vive em desertos e aguenta dias sem beber água. Ao contrário do que muitos pensam, a corcova não guarda água, e sim gordura, que vira energia. Quando encontra água, pode beber mais de cem litros em poucos minutos. Os cílios longos protegem os olhos da areia.",
+          "palavras": ["CAMELO", "DESERTOS", "DIAS", "ÁGUA", "CORCOVA", "GORDURA", "CEM", "LITROS", "CÍLIOS", "AREIA"]
+        },
+        {
+          "titulo": "Zebra",
+          "texto": "Cada zebra tem um desenho de listras único, como uma impressão digital. Os cientistas acham que as listras ajudam a confundir os predadores e a espantar moscas. Por baixo do pelo, a pele da zebra é escura. Elas vivem em bandos nas savanas da África.",
+          "palavras": ["ZEBRA", "LISTRAS", "ÚNICO", "MOSCAS", "PELO", "PELE", "ESCURA", "BANDOS", "SAVANAS", "ÁFRICA"]
+        },
+        {
+          "titulo": "Hipopótamo",
+          "texto": "O hipopótamo passa o dia dentro da água para fugir do sol forte da África. Sua pele solta um líquido avermelhado que funciona como protetor solar. Apesar de pesado, corre rápido em terra. O nome vem do grego e quer dizer cavalo do rio.",
+          "palavras": ["DIA", "ÁGUA", "SOL", "ÁFRICA", "PELE", "PROTETOR", "TERRA", "NOME", "CAVALO", "RIO"]
+        },
+        {
+          "titulo": "Polvo",
+          "texto": "O polvo tem oito braços, três corações e sangue azul. É muito inteligente: abre potes, foge de aquários e resolve desafios. Consegue mudar de cor e de textura em segundos para se esconder. Quando se assusta, solta uma nuvem de tinta e escapa.",
+          "palavras": ["POLVO", "OITO", "BRAÇOS", "TRÊS", "SANGUE", "AZUL", "POTES", "COR", "NUVEM", "TINTA"]
+        },
+        {
+          "titulo": "Tubarão-branco",
+          "texto": "O tubarão-branco é um dos maiores peixes predadores do mar e pode passar de seis metros. Sente cheiro de sangue de muito longe e percebe pequenos sinais elétricos dos animais. Ao longo da vida, troca milhares de dentes. Ataques a pessoas são raros.",
+          "palavras": ["TUBARÃO", "BRANCO", "PEIXES", "MAR", "SEIS", "METROS", "SANGUE", "VIDA", "DENTES", "RAROS"]
+        },
+        {
+          "titulo": "Tartaruga-gigante",
+          "texto": "As tartarugas-gigantes vivem nas ilhas Galápagos, no Equador, e em Aldabra, no oceano Índico. Podem pesar mais de duzentos quilos e viver mais de cem anos. Foram elas que inspiraram o nome das ilhas: galápago é uma palavra antiga para tartaruga.",
+          "palavras": ["TARTARUGAS", "ILHAS", "GALÁPAGOS", "EQUADOR", "OCEANO", "QUILOS", "CEM", "ANOS", "NOME", "PALAVRA"]
+        },
+        {
+          "titulo": "Abelha",
+          "texto": "As abelhas vivem em colmeias organizadas, com uma rainha, as operárias e os zangões. Para fazer um pouco de mel, visitam milhares de flores. Elas avisam as colegas onde há flores fazendo uma dança. Além do mel, polinizam muitas plantas que viram nossos alimentos.",
+          "palavras": ["ABELHAS", "COLMEIAS", "RAINHA", "OPERÁRIAS", "ZANGÕES", "POUCO", "MEL", "FLORES", "DANÇA", "PLANTAS"]
+        },
+        {
+          "titulo": "Pavão",
+          "texto": "O pavão macho tem uma cauda enorme, com penas verdes e azuis cheias de desenhos que parecem olhos. Ele abre a cauda como um leque para chamar a atenção das fêmeas. Apesar do tamanho, consegue voar e costuma dormir no alto das árvores. É a ave nacional da Índia.",
+          "palavras": ["PAVÃO", "MACHO", "CAUDA", "PENAS", "VERDES", "OLHOS", "LEQUE", "FÊMEAS", "VOAR", "ÍNDIA"]
         },
         {
           "titulo": "Flamingo",
-          "texto": "Os flamingos nascem cinzentos. Eles ficam cor-de-rosa por causa do que comem: pequenos camarões e algas da água salgada.",
-          "palavras": ["FLAMINGOS", "ROSA", "COR", "ALGAS", "ÁGUA", "NASCEM", "COMEM", "CAMARÕES", "CINZENTOS", "SALGADA"]
-        },
-        {
-          "titulo": "Arco-íris",
-          "texto": "O arco-íris aparece quando o sol brilha atrás de nós e há gotas de chuva no ar. Cada gota separa a luz branca em várias cores: vermelho, laranja, amarelo, verde, azul e violeta.",
-          "palavras": ["ARCO", "ÍRIS", "SOL", "CHUVA", "GOTAS", "LUZ", "BRANCA", "VERDE", "AMARELO", "VIOLETA"]
+          "texto": "Os flamingos nascem cinzentos. Eles ficam cor-de-rosa por causa do que comem: pequenos camarões e algas da água salgada. Costumam descansar apoiados numa perna só, e vivem em grandes bandos.",
+          "palavras": ["FLAMINGOS", "ROSA", "COR", "ALGAS", "ÁGUA", "NASCEM", "COMEM", "CAMARÕES", "CINZENTOS", "PERNA"]
         }
       ]
     },
     {
-      "nome": "Casa",
+      "nome": "Curiosidades do Brasil",
       "temas": [
         {
-          "titulo": "Fogão a lenha",
-          "texto": "Antes do fogão a gás, muita comida era feita no fogão a lenha. Ele esquentava a cozinha inteira nos dias frios, e a panela de ferro passava horas no fogo.",
-          "palavras": ["FOGÃO", "LENHA", "GÁS", "COMIDA", "PANELA", "FERRO", "FOGO", "FRIOS", "HORAS", "COZINHA"]
+          "titulo": "Cristo Redentor",
+          "texto": "O Cristo Redentor fica no alto do morro do Corcovado, no Rio de Janeiro, e foi inaugurado em 1931. A estátua tem trinta metros de altura, sem contar a base. É de concreto, coberto por milhares de pedacinhos de pedra-sabão. Em 2007, foi eleito uma das sete novas maravilhas do mundo.",
+          "palavras": ["CRISTO", "MORRO", "RIO", "ESTÁTUA", "METROS", "BASE", "CONCRETO", "PEDRA", "SABÃO", "SETE"]
         },
         {
-          "titulo": "Telha de barro",
-          "texto": "As telhas de barro são feitas de argila cozida no forno. Elas ajudam a deixar a casa mais fresca no calor e duram muitos anos no telhado.",
-          "palavras": ["TELHAS", "BARRO", "ARGILA", "FORNO", "CASA", "FRESCA", "CALOR", "ANOS", "TELHADO", "COZIDA"]
+          "titulo": "Pão de Açúcar",
+          "texto": "O Pão de Açúcar é um morro de pedra na entrada da baía de Guanabara, no Rio de Janeiro. Seu bondinho, inaugurado em 1912, foi um dos primeiros teleféricos do mundo. Uma explicação para o nome é que o morro lembra os blocos de açúcar feitos nos antigos engenhos.",
+          "palavras": ["PÃO", "AÇÚCAR", "MORRO", "PEDRA", "BAÍA", "RIO", "BONDINHO", "MUNDO", "NOME", "ENGENHOS"]
         },
         {
-          "titulo": "Vidro da janela",
-          "texto": "O vidro da janela é feito de areia derretida em fornos muito quentes. Antigamente, o vidro era tão caro que muitas casas tinham janelas pequenas.",
-          "palavras": ["VIDRO", "JANELA", "AREIA", "FORNOS", "CARO", "CASAS", "QUENTES", "JANELAS", "DERRETIDA"]
+          "titulo": "Cataratas do Iguaçu",
+          "texto": "As Cataratas do Iguaçu ficam na divisa entre o Brasil e a Argentina, no Paraná. São cerca de duzentas e setenta e cinco quedas d'água. A mais famosa é a Garganta do Diabo. O nome Iguaçu vem do tupi e quer dizer água grande.",
+          "palavras": ["IGUAÇU", "BRASIL", "PARANÁ", "QUEDAS", "ÁGUA", "GARGANTA", "DIABO", "NOME", "TUPI", "GRANDE"]
+        },
+        {
+          "titulo": "Amazônia",
+          "texto": "A Floresta Amazônica é a maior floresta tropical do mundo e se estende por nove países, mas a maior parte fica no Brasil. O rio Amazonas é o maior rio do mundo em volume de água. Na floresta vivem milhares de espécies de plantas, peixes, aves e insetos.",
+          "palavras": ["FLORESTA", "MAIOR", "MUNDO", "NOVE", "PAÍSES", "RIO", "ÁGUA", "PLANTAS", "PEIXES", "AVES"]
+        },
+        {
+          "titulo": "Pantanal",
+          "texto": "O Pantanal é a maior planície alagada do mundo e fica em Mato Grosso e Mato Grosso do Sul. Na época das chuvas, boa parte dele vira um mar de água doce. É um dos melhores lugares para ver animais, como jacarés, capivaras, araras e onças.",
+          "palavras": ["PANTANAL", "MAIOR", "MATO", "GROSSO", "SUL", "CHUVAS", "MAR", "DOCE", "ANIMAIS", "ARARAS"]
+        },
+        {
+          "titulo": "Lençóis Maranhenses",
+          "texto": "Os Lençóis Maranhenses, no Maranhão, parecem um deserto de dunas brancas de areia. Mas não é deserto: ali chove bastante no começo do ano. Entre as dunas se formam lagoas de água doce, azuis e verdes. Algumas lagoas têm até peixes.",
+          "palavras": ["LENÇÓIS", "DUNAS", "AREIA", "DESERTO", "LAGOAS", "ÁGUA", "DOCE", "AZUIS", "VERDES", "PEIXES"]
+        },
+        {
+          "titulo": "Fernando de Noronha",
+          "texto": "Fernando de Noronha é um arquipélago no meio do oceano Atlântico, que pertence a Pernambuco. Suas praias estão entre as mais bonitas do mundo. Lá vivem golfinhos-rotadores, que dão saltos girando no ar. Para proteger a natureza, o número de visitantes é controlado.",
+          "palavras": ["FERNANDO", "NORONHA", "MEIO", "OCEANO", "PRAIAS", "MUNDO", "GOLFINHOS", "SALTOS", "NATUREZA", "NÚMERO"]
+        },
+        {
+          "titulo": "Chapada Diamantina",
+          "texto": "A Chapada Diamantina fica no interior da Bahia e tem esse nome porque, no século dezenove, ali se encontraram muitos diamantes. Hoje é famosa pelas trilhas, grutas, cachoeiras e poços de água azul. A Cachoeira da Fumaça é uma das mais altas do Brasil.",
+          "palavras": ["CHAPADA", "BAHIA", "NOME", "DIAMANTES", "TRILHAS", "GRUTAS", "POÇOS", "ÁGUA", "AZUL", "FUMAÇA"]
+        },
+        {
+          "titulo": "Rio São Francisco",
+          "texto": "O rio São Francisco nasce na serra da Canastra, em Minas Gerais, e corre até o mar, entre Alagoas e Sergipe. É chamado de rio da integração nacional, porque une o Sudeste e o Nordeste. O povo o chama carinhosamente de Velho Chico.",
+          "palavras": ["RIO", "SERRA", "CANASTRA", "MINAS", "MAR", "ALAGOAS", "SERGIPE", "POVO", "VELHO", "CHICO"]
+        },
+        {
+          "titulo": "Brasília",
+          "texto": "Brasília foi construída no meio do Cerrado e inaugurada em 1960, no governo de Juscelino Kubitschek. O projeto da cidade é de Lúcio Costa, e os prédios foram desenhados por Oscar Niemeyer. Vista de cima, a cidade lembra um avião.",
+          "palavras": ["CERRADO", "PROJETO", "CIDADE", "LÚCIO", "COSTA", "PRÉDIOS", "OSCAR", "NIEMEYER", "CIMA", "AVIÃO"]
+        },
+        {
+          "titulo": "Ouro Preto",
+          "texto": "Ouro Preto, em Minas Gerais, foi uma das cidades mais ricas do Brasil na época do ouro. Suas ruas de pedra, ladeiras e igrejas antigas são patrimônio da humanidade. Lá estão obras de Aleijadinho, grande escultor do barroco. Foi também palco da Inconfidência Mineira.",
+          "palavras": ["OURO", "PRETO", "MINAS", "CIDADES", "RUAS", "PEDRA", "IGREJAS", "OBRAS", "ESCULTOR", "BARROCO"]
+        },
+        {
+          "titulo": "Pelourinho",
+          "texto": "O Pelourinho é o centro histórico de Salvador, na Bahia, primeira capital do Brasil. Tem casarões coloridos, ladeiras de pedra e igrejas cheias de ouro. É patrimônio da humanidade e berço de muita música, como o samba-reggae do Olodum.",
+          "palavras": ["CENTRO", "SALVADOR", "BAHIA", "CAPITAL", "BRASIL", "PEDRA", "IGREJAS", "OURO", "MÚSICA", "OLODUM"]
+        },
+        {
+          "titulo": "Teatro Amazonas",
+          "texto": "O Teatro Amazonas foi inaugurado em Manaus em 1896, no auge da borracha, quando a cidade ficou muito rica. Muitos materiais vieram da Europa, como o mármore da Itália. A cúpula é coberta por milhares de telhas coloridas, nas cores da bandeira do Brasil.",
+          "palavras": ["TEATRO", "MANAUS", "BORRACHA", "CIDADE", "EUROPA", "MÁRMORE", "ITÁLIA", "CÚPULA", "TELHAS", "CORES"]
+        },
+        {
+          "titulo": "Usina de Itaipu",
+          "texto": "A Usina de Itaipu fica no rio Paraná, na fronteira entre o Brasil e o Paraguai, que são donos dela juntos. É uma das maiores hidrelétricas do mundo. Com o ferro e o aço usados na obra, daria para construir centenas de torres Eiffel.",
+          "palavras": ["USINA", "RIO", "PARANÁ", "BRASIL", "PARAGUAI", "MUNDO", "FERRO", "AÇO", "OBRA", "TORRES"]
+        },
+        {
+          "titulo": "Bandeira do Brasil",
+          "texto": "A bandeira do Brasil foi criada em 1889, logo após a Proclamação da República. O verde e o amarelo vieram das cores das famílias imperiais. As estrelas mostram o céu do Rio de Janeiro na manhã de 15 de novembro de 1889, e cada uma representa um estado.",
+          "palavras": ["BANDEIRA", "BRASIL", "VERDE", "AMARELO", "CORES", "ESTRELAS", "CÉU", "RIO", "MANHÃ", "ESTADO"]
+        },
+        {
+          "titulo": "Hino Nacional",
+          "texto": "A música do Hino Nacional foi composta por Francisco Manuel da Silva, por volta de 1831. A letra que cantamos hoje, de Joaquim Osório Duque-Estrada, só foi oficializada em 1922. Ela começa assim: Ouviram do Ipiranga as margens plácidas.",
+          "palavras": ["HINO", "MÚSICA", "FRANCISCO", "MANUEL", "SILVA", "LETRA", "JOAQUIM", "DUQUE", "ESTRADA", "IPIRANGA"]
+        },
+        {
+          "titulo": "Independência do Brasil",
+          "texto": "A Independência do Brasil foi proclamada por Dom Pedro em 7 de setembro de 1822, às margens do riacho Ipiranga, em São Paulo. Segundo a tradição, ele gritou Independência ou Morte. Pouco depois, foi coroado o primeiro imperador do Brasil.",
+          "palavras": ["BRASIL", "DOM", "PEDRO", "SETEMBRO", "RIACHO", "IPIRANGA", "PAULO", "GRITOU", "MORTE", "IMPERADOR"]
+        },
+        {
+          "titulo": "Carnaval",
+          "texto": "O Carnaval é uma das maiores festas do mundo. No Rio de Janeiro, as escolas de samba desfilam no Sambódromo, projetado por Oscar Niemeyer. Em Salvador, o povo segue os trios elétricos. Em Recife e Olinda, tem frevo e bonecos gigantes.",
+          "palavras": ["FESTAS", "MUNDO", "RIO", "ESCOLAS", "SAMBA", "SALVADOR", "POVO", "TRIOS", "FREVO", "BONECOS"]
+        },
+        {
+          "titulo": "Festa Junina",
+          "texto": "As festas juninas homenageiam santos de junho, como Santo Antônio, São João e São Pedro. Tem quadrilha, fogueira, bandeirinhas e comidas de milho, como pamonha e canjica. Em Campina Grande e Caruaru, no Nordeste, o São João dura o mês inteiro.",
+          "palavras": ["FESTAS", "SANTOS", "JUNHO", "JOÃO", "QUADRILHA", "FOGUEIRA", "MILHO", "PAMONHA", "CANJICA", "MÊS"]
+        },
+        {
+          "titulo": "Futebol",
+          "texto": "O futebol chegou ao Brasil em 1894, trazido por Charles Miller, que voltou da Inglaterra com bolas e regras. O Brasil é o único país que ganhou cinco Copas do Mundo: 1958, 1962, 1970, 1994 e 2002. Pelé, o Rei do Futebol, ganhou três delas.",
+          "palavras": ["FUTEBOL", "BRASIL", "CHARLES", "MILLER", "BOLAS", "REGRAS", "CINCO", "COPAS", "PELÉ", "REI"]
         }
       ]
     },
     {
-      "nome": "Países",
+      "nome": "Receitas",
       "temas": [
         {
-          "titulo": "Brasil",
-          "texto": "O Brasil é o maior país da América do Sul e o único da região onde se fala português. A Floresta Amazônica cobre boa parte do norte do país.",
-          "palavras": ["BRASIL", "MAIOR", "PAÍS", "SUL", "NORTE", "ÚNICO", "AMÉRICA", "FLORESTA", "PORTUGUÊS", "AMAZÔNICA"]
+          "titulo": "Feijoada",
+          "texto": "Deixe o feijão-preto de molho na noite anterior, e as carnes salgadas também, trocando a água para tirar o sal. No dia, cozinhe o feijão com as carnes, como paio, costelinha e linguiça, até ficar tudo macio. Refogue alho e cebola e junte ao feijão. Sirva com arroz, couve, farofa e laranja.",
+          "palavras": ["FEIJÃO", "PRETO", "CARNES", "ÁGUA", "SAL", "PAIO", "ALHO", "CEBOLA", "ARROZ", "COUVE"]
         },
         {
-          "titulo": "Japão",
-          "texto": "O Japão é formado por milhares de ilhas. Lá, o trem-bala passa de trezentos quilômetros por hora e quase nunca atrasa. O monte Fuji é o ponto mais alto do país.",
-          "palavras": ["JAPÃO", "ILHAS", "TREM", "BALA", "HORA", "MONTE", "FUJI", "ALTO", "PAÍS", "MILHARES"]
+          "titulo": "Pão de queijo",
+          "texto": "Ferva uma xícara de leite com meia xícara de óleo e uma pitada de sal. Despeje sobre meio quilo de polvilho e mexa bem. Depois de amornar, junte dois ovos e uma xícara e meia de queijo ralado, e sove até a massa ficar lisa. Faça bolinhas e asse em forno quente até dourar.",
+          "palavras": ["LEITE", "ÓLEO", "SAL", "POLVILHO", "OVOS", "QUEIJO", "MASSA", "BOLINHAS", "FORNO", "DOURAR"]
         },
         {
-          "titulo": "Egito",
-          "texto": "No Egito ficam as pirâmides de Gizé, construídas há mais de quatro mil anos. O rio Nilo atravessa o deserto e foi ele que permitiu a vida e a agricultura na região.",
-          "palavras": ["EGITO", "GIZÉ", "MIL", "ANOS", "RIO", "NILO", "VIDA", "DESERTO", "PIRÂMIDES", "QUATRO"]
+          "titulo": "Brigadeiro",
+          "texto": "Numa panela, coloque uma lata de leite condensado, uma colher de sopa de manteiga e duas colheres de chocolate em pó. Mexa sem parar, em fogo baixo, até a massa desgrudar do fundo da panela. Deixe esfriar, unte as mãos com manteiga, faça bolinhas e passe no granulado.",
+          "palavras": ["PANELA", "LATA", "LEITE", "MANTEIGA", "FOGO", "BAIXO", "MASSA", "FUNDO", "MÃOS", "GRANULADO"]
         },
         {
-          "titulo": "Itália",
-          "texto": "A Itália tem o formato de uma bota. Foi lá que nasceu a pizza, na cidade de Nápoles. Roma, a capital, guarda o Coliseu, uma arena com quase dois mil anos.",
-          "palavras": ["ITÁLIA", "BOTA", "PIZZA", "ROMA", "ARENA", "ANOS", "CIDADE", "NÁPOLES", "CAPITAL", "COLISEU"]
+          "titulo": "Moqueca",
+          "texto": "Numa panela de barro, faça camadas de cebola, tomate e pimentão em rodelas, com postas de peixe temperadas com limão, alho e sal. Regue com leite de coco e azeite de dendê. Tampe e cozinhe em fogo baixo, sem mexer, por uns vinte minutos. Finalize com coentro e sirva com arroz e pirão.",
+          "palavras": ["PANELA", "BARRO", "CEBOLA", "TOMATE", "PEIXE", "LIMÃO", "COCO", "DENDÊ", "COENTRO", "PIRÃO"]
+        },
+        {
+          "titulo": "Acarajé",
+          "texto": "Deixe o feijão-fradinho de molho e esfregue bem para tirar as cascas. Bata no processador com cebola e sal até virar uma massa. Bata mais com uma colher, para a massa ficar fofa. Frite colheradas no azeite de dendê bem quente. Abra e recheie com vatapá, caruru e camarão.",
+          "palavras": ["FEIJÃO", "CASCAS", "CEBOLA", "SAL", "MASSA", "FOFA", "DENDÊ", "VATAPÁ", "CARURU", "CAMARÃO"]
+        },
+        {
+          "titulo": "Vatapá",
+          "texto": "Deixe pão amanhecido de molho no leite de coco. Bata no liquidificador com camarão seco, amendoim, castanha-de-caju, cebola e gengibre. Leve ao fogo mexendo sempre, até engrossar como um creme. Termine com azeite de dendê e coentro. Na Bahia, acompanha o acarajé.",
+          "palavras": ["PÃO", "LEITE", "COCO", "CAMARÃO", "SECO", "CEBOLA", "FOGO", "CREME", "DENDÊ", "BAHIA"]
+        },
+        {
+          "titulo": "Coxinha",
+          "texto": "Cozinhe o frango com alho e cebola e desfie. Refogue com tomate e cheiro-verde para o recheio. Com o caldo do cozimento e farinha de trigo, faça uma massa e mexa até soltar da panela. Abra porções na mão, recheie e modele a coxinha. Passe no ovo e na farinha de rosca e frite.",
+          "palavras": ["FRANGO", "ALHO", "CEBOLA", "TOMATE", "CALDO", "TRIGO", "MASSA", "PANELA", "OVO", "ROSCA"]
+        },
+        {
+          "titulo": "Pastel de feira",
+          "texto": "Abra a massa de pastel bem fininha e corte em retângulos. Coloque o recheio só de um lado: carne moída refogada, queijo, palmito ou frango. Dobre, aperte as bordas com um garfo e frite em óleo bem quente até ficar dourado e cheio de bolhas. Na feira, combina com caldo de cana.",
+          "palavras": ["MASSA", "CARNE", "QUEIJO", "PALMITO", "FRANGO", "BORDAS", "GARFO", "ÓLEO", "FEIRA", "CANA"]
+        },
+        {
+          "titulo": "Tapioca",
+          "texto": "Use a goma de tapioca já hidratada. Passe pela peneira, para ficar soltinha, e espalhe uma camada numa frigideira antiaderente, sem gordura. Em fogo médio, os grãozinhos se grudam e viram uma panqueca branca. Vire, recheie com queijo coalho, coco ou manteiga e dobre ao meio.",
+          "palavras": ["GOMA", "PENEIRA", "CAMADA", "FOGO", "BRANCA", "QUEIJO", "COALHO", "COCO", "MANTEIGA", "MEIO"]
+        },
+        {
+          "titulo": "Cuscuz",
+          "texto": "Hidrate a farinha de milho flocada com água e uma pitada de sal, até ficar úmida como areia molhada. Espere uns dez minutos. Coloque na cuscuzeira, sem apertar, com água no fundo. Cozinhe no vapor por uns quinze minutos. Sirva quente com manteiga, ovo ou carne de sol.",
+          "palavras": ["FARINHA", "MILHO", "ÁGUA", "SAL", "AREIA", "DEZ", "VAPOR", "MANTEIGA", "OVO", "CARNE"]
+        },
+        {
+          "titulo": "Baião de dois",
+          "texto": "Cozinhe o feijão-de-corda até ficar macio, sem desmanchar. Numa panela, frite bacon e carne de sol em cubos, e junte cebola e alho. Acrescente o arroz, o feijão e um pouco do caldo dele, e cozinhe até secar. No fim, misture queijo coalho em cubos e coentro.",
+          "palavras": ["FEIJÃO", "CORDA", "MACIO", "BACON", "CARNE", "SOL", "CEBOLA", "ARROZ", "QUEIJO", "COENTRO"]
+        },
+        {
+          "titulo": "Arroz carreteiro",
+          "texto": "O arroz carreteiro nasceu com os carreteiros do Sul, que viajavam levando charque. Dessalgue o charque na água, trocando algumas vezes, e corte em cubos. Frite na panela com cebola e alho, junte o arroz, refogue e cubra com água quente. Cozinhe até secar e finalize com cheiro-verde.",
+          "palavras": ["ARROZ", "SUL", "CHARQUE", "ÁGUA", "CUBOS", "PANELA", "CEBOLA", "ALHO", "CHEIRO", "VERDE"]
+        },
+        {
+          "titulo": "Churrasco",
+          "texto": "Para um bom churrasco, acenda o carvão com antecedência e espere a brasa ficar forte e sem chama. Tempere a carne só com sal grosso, pouco antes de assar. Não fure a carne com o garfo, para não perder o suco. Depois de assada, deixe descansar um pouco e corte em fatias finas.",
+          "palavras": ["CARVÃO", "BRASA", "FORTE", "CHAMA", "CARNE", "SAL", "GROSSO", "GARFO", "SUCO", "FATIAS"]
+        },
+        {
+          "titulo": "Tacacá",
+          "texto": "O tacacá é tomado quente, numa cuia, nas tardes de Belém. Prepare o tucupi, caldo amarelo tirado da mandioca, fervido com alho, chicória e sal. Na cuia, coloque goma de tapioca cozida, camarões secos e folhas de jambu cozidas. Complete com o tucupi bem quente. O jambu deixa a boca dormente.",
+          "palavras": ["CUIA", "BELÉM", "TUCUPI", "CALDO", "ALHO", "SAL", "GOMA", "FOLHAS", "JAMBU", "BOCA"]
+        },
+        {
+          "titulo": "Pamonha",
+          "texto": "Rale o milho verde, tirado das espigas, ou bata no liquidificador com um pouco de leite. Tempere com açúcar e uma pitada de sal, ou com sal e queijo, para a salgada. Coloque a massa dentro das palhas do milho, amarre bem e cozinhe em água fervente por uns quarenta minutos.",
+          "palavras": ["MILHO", "VERDE", "ESPIGAS", "LEITE", "AÇÚCAR", "SAL", "QUEIJO", "MASSA", "PALHAS", "ÁGUA"]
+        },
+        {
+          "titulo": "Canjica",
+          "texto": "Deixe o milho branco de canjica de molho na noite anterior. Cozinhe na panela de pressão com água até ficar macio. Escorra parte da água, junte leite, açúcar, cravo e canela, e deixe engrossar em fogo baixo. Para ficar cremosa, acrescente leite condensado e leite de coco.",
+          "palavras": ["MILHO", "BRANCO", "PANELA", "ÁGUA", "LEITE", "AÇÚCAR", "CRAVO", "CANELA", "FOGO", "COCO"]
+        },
+        {
+          "titulo": "Quindim",
+          "texto": "Misture doze gemas peneiradas com uma xícara e meia de açúcar e cem gramas de coco ralado, sem bater, só mexendo. Junte uma colher de manteiga derretida. Coloque em forminhas untadas com manteiga e açúcar e asse em banho-maria até firmar. Desenforme ainda morno.",
+          "palavras": ["DOZE", "GEMAS", "AÇÚCAR", "CEM", "GRAMAS", "COCO", "MANTEIGA", "FORMINHAS", "BANHO", "MARIA"]
+        },
+        {
+          "titulo": "Bolo de rolo",
+          "texto": "O bolo de rolo é patrimônio de Pernambuco. Bata manteiga com açúcar, junte ovos e farinha de trigo, e espalhe camadas bem finas da massa em assadeiras. Asse por poucos minutos. Ainda quente, passe goiabada derretida e enrole. Repita, enrolando uma camada sobre a outra.",
+          "palavras": ["BOLO", "ROLO", "MANTEIGA", "AÇÚCAR", "OVOS", "TRIGO", "CAMADAS", "MASSA", "MINUTOS", "GOIABADA"]
+        },
+        {
+          "titulo": "Pudim de leite",
+          "texto": "Bata no liquidificador uma lata de leite condensado, a mesma medida de leite e três ovos. Derreta açúcar numa forma com furo no meio até virar uma calda dourada. Despeje a mistura por cima e asse em banho-maria por cerca de uma hora. Gele antes de desenformar.",
+          "palavras": ["LATA", "LEITE", "MEDIDA", "TRÊS", "OVOS", "AÇÚCAR", "FORMA", "CALDA", "BANHO", "HORA"]
+        },
+        {
+          "titulo": "Romeu e Julieta",
+          "texto": "Romeu e Julieta é a dupla de goiabada com queijo, e o nome brincalhão vem do casal apaixonado de Shakespeare. Corte fatias de queijo minas, fresco ou curado, e de goiabada cascão, na mesma espessura, e sirva juntas. Também dá para derreter a goiabada e servir como calda sobre o queijo.",
+          "palavras": ["DUPLA", "GOIABADA", "QUEIJO", "NOME", "CASAL", "FATIAS", "MINAS", "FRESCO", "CASCÃO", "CALDA"]
+        }
+      ]
+    },
+    {
+      "nome": "Plantas e jardim",
+      "temas": [
+        {
+          "titulo": "Ipê",
+          "texto": "O ipê é uma árvore brasileira famosa pelas flores amarelas, roxas, rosas ou brancas. Ele floresce no fim do inverno, quando quase não tem folhas, e a copa fica toda colorida. A flor do ipê-amarelo é considerada um símbolo do Brasil.",
+          "palavras": ["IPÊ", "ÁRVORE", "FLORES", "ROXAS", "ROSAS", "BRANCAS", "INVERNO", "FOLHAS", "COPA", "AMARELO"]
+        },
+        {
+          "titulo": "Girassol",
+          "texto": "O girassol jovem acompanha o sol ao longo do dia, virando de leste para oeste, e à noite volta para o leste. Depois de adulto, para de girar e fica voltado para o nascer do sol. A flor grande é feita de centenas de florzinhas, e das sementes se faz óleo.",
+          "palavras": ["SOL", "DIA", "LESTE", "OESTE", "NOITE", "ADULTO", "FLOR", "GRANDE", "SEMENTES", "ÓLEO"]
+        },
+        {
+          "titulo": "Rosa",
+          "texto": "A rosa é cultivada há milhares de anos e é símbolo do amor. Existem milhares de variedades, de muitas cores e perfumes. Os espinhos ajudam a planta a se proteger. Para florir bem, a roseira gosta de sol pelo menos metade do dia e de poda no fim do inverno.",
+          "palavras": ["ROSA", "AMOR", "CORES", "ESPINHOS", "PLANTA", "ROSEIRA", "SOL", "DIA", "PODA", "INVERNO"]
+        },
+        {
+          "titulo": "Orquídea",
+          "texto": "As orquídeas formam uma das maiores famílias de plantas, com dezenas de milhares de espécies. Muitas vivem presas nos troncos das árvores, sem tirar nada delas. A baunilha, que dá sabor a doces e sorvetes, vem de uma orquídea. Gostam de luz, mas sem sol forte.",
+          "palavras": ["FAMÍLIAS", "PLANTAS", "TRONCOS", "ÁRVORES", "BAUNILHA", "SABOR", "DOCES", "LUZ", "SOL", "FORTE"]
+        },
+        {
+          "titulo": "Bromélia",
+          "texto": "As bromélias são plantas das Américas, e muitas nascem no Brasil. As folhas formam um copinho no centro que guarda água da chuva. Nessa pocinha vivem pequenos sapos e insetos. O abacaxi é da família das bromélias.",
+          "palavras": ["PLANTAS", "BRASIL", "FOLHAS", "CENTRO", "ÁGUA", "CHUVA", "SAPOS", "INSETOS", "ABACAXI", "FAMÍLIA"]
+        },
+        {
+          "titulo": "Violeta",
+          "texto": "A violeta-africana é uma das plantas de vaso mais queridas das casas brasileiras. Gosta de claridade, mas não de sol direto. A rega deve ser feita com cuidado, de preferência por baixo, no pratinho, para não molhar as folhas, que são aveludadas e mancham com água.",
+          "palavras": ["VIOLETA", "PLANTAS", "VASO", "CASAS", "SOL", "REGA", "CUIDADO", "BAIXO", "FOLHAS", "ÁGUA"]
+        },
+        {
+          "titulo": "Samambaia",
+          "texto": "As samambaias são plantas muito antigas, que já existiam antes dos dinossauros. Não têm flores nem sementes: se reproduzem por esporos, uns pontinhos marrons embaixo das folhas. Foram moda nas varandas brasileiras, penduradas em xaxim, hoje trocado por vasos comuns.",
+          "palavras": ["PLANTAS", "ANTIGAS", "FLORES", "ESPOROS", "MARRONS", "FOLHAS", "MODA", "VARANDAS", "XAXIM", "VASOS"]
+        },
+        {
+          "titulo": "Cacto",
+          "texto": "Os cactos vivem em lugares secos e guardam água dentro do caule grosso. Os espinhos são folhas modificadas, que diminuem a perda de água e afastam os bichos. No Nordeste, o mandacaru floresce à noite, e muitos dizem que, quando ele dá flor, a chuva está chegando.",
+          "palavras": ["CACTOS", "ÁGUA", "CAULE", "GROSSO", "ESPINHOS", "FOLHAS", "BICHOS", "NOITE", "FLOR", "CHUVA"]
+        },
+        {
+          "titulo": "Babosa",
+          "texto": "A babosa, também chamada de aloe vera, tem folhas grossas cheias de um gel transparente. Esse gel é usado em cremes, xampus e produtos para a pele. É fácil de cuidar: gosta de sol e de pouca água. Atenção: não é para comer, pois pode fazer mal.",
+          "palavras": ["BABOSA", "ALOE", "VERA", "FOLHAS", "GEL", "CREMES", "PELE", "SOL", "POUCA", "ÁGUA"]
+        },
+        {
+          "titulo": "Espada-de-são-jorge",
+          "texto": "A espada-de-são-jorge tem folhas longas e firmes, como uma lâmina. Na tradição popular, é colocada na entrada da casa para proteger. É uma das plantas mais resistentes: aguenta sombra, sol e esquecimento na rega. Atenção: é tóxica para cães e gatos.",
+          "palavras": ["ESPADA", "JORGE", "FOLHAS", "CASA", "PLANTAS", "SOMBRA", "SOL", "REGA", "CÃES", "GATOS"]
+        },
+        {
+          "titulo": "Comigo-ninguém-pode",
+          "texto": "A comigo-ninguém-pode tem folhas grandes, verdes com manchas claras. O nome popular vem da crença de que ela afasta o mau-olhado. Mas cuidado: todas as partes da planta são venenosas, e o líquido pode queimar a boca. Deixe longe de crianças e animais.",
+          "palavras": ["FOLHAS", "VERDES", "MANCHAS", "NOME", "OLHADO", "PLANTA", "BOCA", "LONGE", "CRIANÇAS", "ANIMAIS"]
+        },
+        {
+          "titulo": "Hortelã",
+          "texto": "A hortelã é uma erva de folhas perfumadas e refrescantes. Cresce muito rápido e se espalha pelo canteiro, por isso é bom plantar em vaso. Vai bem no chá, no suco de abacaxi, no quibe e na salada. Gosta de terra úmida e de sol pela manhã.",
+          "palavras": ["ERVA", "FOLHAS", "VASO", "CHÁ", "SUCO", "ABACAXI", "QUIBE", "TERRA", "SOL", "MANHÃ"]
+        },
+        {
+          "titulo": "Manjericão",
+          "texto": "O manjericão é a erva preferida dos italianos e não pode faltar no molho de tomate e na pizza. É a base do pesto, um molho com azeite, alho e queijo. Para a planta durar mais, corte as flores quando aparecerem: assim ela continua dando folhas.",
+          "palavras": ["ERVA", "MOLHO", "TOMATE", "PIZZA", "PESTO", "AZEITE", "ALHO", "QUEIJO", "FLORES", "FOLHAS"]
+        },
+        {
+          "titulo": "Alecrim",
+          "texto": "O alecrim é uma erva de cheiro forte, com folhas finas como agulhas. Vem da região do mar Mediterrâneo. Combina com batatas, carnes e pães. Gosta de sol forte e de pouca água: o excesso de rega é o que mais mata o alecrim.",
+          "palavras": ["ALECRIM", "ERVA", "CHEIRO", "FORTE", "FOLHAS", "AGULHAS", "MAR", "BATATAS", "CARNES", "SOL"]
+        },
+        {
+          "titulo": "Vitória-régia",
+          "texto": "A vitória-régia é uma planta aquática da Amazônia. Suas folhas redondas boiam na água e podem passar de dois metros de largura. A flor abre à noite, branca, e no dia seguinte fica rosada. Segundo uma lenda indígena, ela era uma moça que queria virar estrela.",
+          "palavras": ["PLANTA", "FOLHAS", "ÁGUA", "METROS", "FLOR", "NOITE", "BRANCA", "LENDA", "MOÇA", "ESTRELA"]
+        },
+        {
+          "titulo": "Pau-brasil",
+          "texto": "O pau-brasil deu nome ao nosso país. Da madeira se tirava uma tinta vermelha, cor de brasa, muito valiosa na Europa. Por isso foi muito explorado e quase desapareceu da Mata Atlântica. Hoje é a árvore nacional, e sua madeira é usada em arcos de violino.",
+          "palavras": ["PAU", "BRASIL", "NOME", "PAÍS", "MADEIRA", "TINTA", "BRASA", "EUROPA", "MATA", "ARCOS"]
+        },
+        {
+          "titulo": "Araucária",
+          "texto": "A araucária, ou pinheiro-do-paraná, é a árvore símbolo do Sul. Tem a copa em forma de taça e pode viver centenas de anos. Suas pinhas guardam o pinhão, alimento de pessoas e animais no inverno. É uma árvore ameaçada, e por isso o corte é proibido.",
+          "palavras": ["PINHEIRO", "PARANÁ", "ÁRVORE", "SUL", "COPA", "TAÇA", "ANOS", "PINHAS", "PINHÃO", "INVERNO"]
+        },
+        {
+          "titulo": "Minhoca",
+          "texto": "A minhoca é a melhor amiga do jardim. Ela cava túneis que deixam a terra fofa, com ar e espaço para a água. Come restos de folhas e devolve um adubo rico, o húmus. Não tem olhos, mas sente a luz pela pele. Onde há muitas minhocas, a terra é boa.",
+          "palavras": ["MINHOCA", "AMIGA", "JARDIM", "TÚNEIS", "TERRA", "FOFA", "ÁGUA", "FOLHAS", "HÚMUS", "PELE"]
+        },
+        {
+          "titulo": "Compostagem",
+          "texto": "Na compostagem, restos de frutas, verduras, cascas de ovo e borra de café viram adubo. Basta intercalar esses restos com folhas secas ou serragem num balde com furos, e mexer de vez em quando. Em alguns meses, o lixo vira uma terra escura e cheirosa, ótima para as plantas.",
+          "palavras": ["RESTOS", "FRUTAS", "CASCAS", "OVO", "CAFÉ", "ADUBO", "FOLHAS", "BALDE", "MESES", "TERRA"]
+        },
+        {
+          "titulo": "Horta em casa",
+          "texto": "Dá para ter horta até na janela do apartamento. Cebolinha, salsinha, alface e tomate-cereja crescem bem em vasos. O importante é ter algumas horas de sol por dia, vasos com furos no fundo e rega sem encharcar. Colher o que você plantou tem outro sabor.",
+          "palavras": ["HORTA", "JANELA", "ALFACE", "TOMATE", "VASOS", "HORAS", "SOL", "FUNDO", "REGA", "SABOR"]
+        }
+      ]
+    },
+    {
+      "nome": "Corpo humano",
+      "temas": [
+        {
+          "titulo": "Coração",
+          "texto": "O coração bate cerca de cem mil vezes por dia, sem parar, desde antes de nascermos. Ele tem mais ou menos o tamanho de uma mão fechada. A cada batida, empurra o sangue por uma rede de vasos tão longa que daria para dar a volta na Terra mais de duas vezes.",
+          "palavras": ["CORAÇÃO", "BATE", "CEM", "MIL", "DIA", "MÃO", "SANGUE", "REDE", "VASOS", "TERRA"]
+        },
+        {
+          "titulo": "Cérebro",
+          "texto": "O cérebro pesa cerca de um quilo e meio e é formado por bilhões de neurônios, que conversam por sinais elétricos. Mesmo sendo pequeno, usa uns vinte por cento da energia do corpo. Ele nunca para: até durante o sono continua trabalhando e organizando as lembranças.",
+          "palavras": ["CÉREBRO", "QUILO", "MEIO", "NEURÔNIOS", "SINAIS", "VINTE", "ENERGIA", "CORPO", "SONO", "LEMBRANÇAS"]
+        },
+        {
+          "titulo": "Pulmões",
+          "texto": "Respiramos cerca de vinte mil vezes por dia, quase sempre sem perceber. Os pulmões são cheios de saquinhos de ar, os alvéolos. Se fossem abertos e esticados, cobririam uma área parecida com a de uma quadra de tênis. O pulmão esquerdo é um pouco menor, para dar espaço ao coração.",
+          "palavras": ["VINTE", "MIL", "DIA", "PULMÕES", "ALVÉOLOS", "ÁREA", "QUADRA", "TÊNIS", "ESPAÇO", "CORAÇÃO"]
+        },
+        {
+          "titulo": "Sangue",
+          "texto": "Um adulto tem de quatro a seis litros de sangue. As hemácias, que dão a cor vermelha, levam o oxigênio dos pulmões para o corpo todo. Cada uma vive uns quatro meses e é feita dentro dos ossos, na medula. Uma única doação de sangue pode ajudar a salvar várias vidas.",
+          "palavras": ["ADULTO", "LITROS", "SANGUE", "COR", "OXIGÊNIO", "CORPO", "MESES", "OSSOS", "MEDULA", "DOAÇÃO"]
+        },
+        {
+          "titulo": "Ossos",
+          "texto": "O bebê nasce com uns trezentos ossos, mas alguns se juntam com o tempo, e o adulto fica com duzentos e seis. O maior é o fêmur, na coxa. O menor fica dentro do ouvido e é do tamanho de um grão de arroz. Os ossos são vivos e se renovam ao longo da vida.",
+          "palavras": ["BEBÊ", "OSSOS", "ADULTO", "MAIOR", "FÊMUR", "COXA", "OUVIDO", "GRÃO", "ARROZ", "VIDA"]
+        },
+        {
+          "titulo": "Músculos",
+          "texto": "O corpo humano tem mais de seiscentos músculos. Eles trabalham puxando os ossos, nunca empurrando. Para sorrir, usamos vários músculos do rosto. O que mais trabalha é o coração, que nunca descansa. Já o mais forte, pelo tamanho, é o masseter, que fecha a boca ao mastigar.",
+          "palavras": ["CORPO", "MÚSCULOS", "OSSOS", "SORRIR", "ROSTO", "CORAÇÃO", "FORTE", "MASSETER", "BOCA", "MASTIGAR"]
+        },
+        {
+          "titulo": "Pele",
+          "texto": "A pele é o maior órgão do corpo. Num adulto, pesa alguns quilos e, esticada, cobriria uns dois metros quadrados. Ela se renova o tempo todo, mais ou menos a cada mês. Protege contra germes, ajuda a controlar a temperatura com o suor e sente o toque, o calor e o frio.",
+          "palavras": ["PELE", "MAIOR", "ÓRGÃO", "CORPO", "QUILOS", "METROS", "MÊS", "SUOR", "TOQUE", "FRIO"]
+        },
+        {
+          "titulo": "Olhos",
+          "texto": "Os olhos piscam cerca de quinze vezes por minuto, para limpar e molhar a superfície. A imagem chega de cabeça para baixo no fundo do olho, e é o cérebro que a desvira. A parte colorida se chama íris, e o desenho dela é único em cada pessoa, como a impressão digital.",
+          "palavras": ["OLHOS", "MINUTO", "IMAGEM", "CABEÇA", "FUNDO", "OLHO", "CÉREBRO", "ÍRIS", "DESENHO", "ÚNICO"]
+        },
+        {
+          "titulo": "Ouvidos",
+          "texto": "Além de ouvir, os ouvidos cuidam do equilíbrio. Dentro deles há canais com líquido que avisam ao cérebro a posição da cabeça. Quando a gente gira muito, o líquido continua mexendo, e por isso ficamos tontos. A cera é natural e protege o ouvido de poeira e germes.",
+          "palavras": ["OUVIR", "OUVIDOS", "CANAIS", "GIRA", "CÉREBRO", "CABEÇA", "TONTOS", "CERA", "POEIRA", "GERMES"]
+        },
+        {
+          "titulo": "Nariz e olfato",
+          "texto": "O nariz consegue reconhecer milhares de cheiros diferentes. O olfato é muito ligado à memória: um cheiro pode trazer de volta uma lembrança da infância, como o bolo da avó. Boa parte do que chamamos de sabor vem, na verdade, do cheiro. Por isso, gripado, a comida parece sem gosto.",
+          "palavras": ["NARIZ", "CHEIROS", "MEMÓRIA", "CHEIRO", "INFÂNCIA", "BOLO", "AVÓ", "SABOR", "COMIDA", "GOSTO"]
+        },
+        {
+          "titulo": "Língua e paladar",
+          "texto": "A língua tem milhares de papilas com receptores de sabor. Ela sente o doce, o salgado, o azedo, o amargo e o umami, o gosto de caldo de carne. Diferente do que se aprendia na escola, todos os sabores são sentidos na língua inteira, e não cada um num cantinho.",
+          "palavras": ["LÍNGUA", "PAPILAS", "SABOR", "DOCE", "SALGADO", "AZEDO", "AMARGO", "GOSTO", "CALDO", "ESCOLA"]
+        },
+        {
+          "titulo": "Dentes",
+          "texto": "O esmalte que cobre os dentes é a parte mais dura do corpo humano, mais dura que os ossos. Temos duas dentições: vinte dentes de leite na infância e até trinta e dois na vida adulta. Os últimos a nascer são os sisos, e algumas pessoas nem chegam a tê-los.",
+          "palavras": ["ESMALTE", "DENTES", "DURA", "CORPO", "OSSOS", "VINTE", "LEITE", "VIDA", "ADULTA", "SISOS"]
+        },
+        {
+          "titulo": "Estômago",
+          "texto": "O estômago produz um suco ácido tão forte que ajuda a desmanchar os alimentos. Para não se digerir, ele tem uma camada de muco que se renova o tempo todo. Vazio, é pequeno, mas se estica bastante depois de uma refeição. O ronco da barriga é o movimento do estômago e do intestino.",
+          "palavras": ["SUCO", "ÁCIDO", "FORTE", "ALIMENTOS", "CAMADA", "MUCO", "VAZIO", "REFEIÇÃO", "RONCO", "BARRIGA"]
+        },
+        {
+          "titulo": "Intestino",
+          "texto": "O intestino delgado mede vários metros e fica todo enrolado dentro da barriga. É ali que os nutrientes da comida passam para o sangue. Ele abriga trilhões de bactérias do bem, que ajudam na digestão e na defesa do corpo. Tem tantos neurônios que é chamado de segundo cérebro.",
+          "palavras": ["METROS", "BARRIGA", "COMIDA", "SANGUE", "BEM", "DEFESA", "CORPO", "NEURÔNIOS", "CÉREBRO", "BACTÉRIAS"]
+        },
+        {
+          "titulo": "Fígado",
+          "texto": "O fígado é o maior órgão interno do corpo e faz centenas de tarefas: limpa o sangue, guarda energia e produz a bile, que ajuda a digerir as gorduras. Ele tem uma capacidade rara: consegue se regenerar. Mesmo depois de perder uma parte, volta a crescer.",
+          "palavras": ["FÍGADO", "MAIOR", "ÓRGÃO", "CORPO", "SANGUE", "ENERGIA", "BILE", "RARA", "PARTE", "CRESCER"]
+        },
+        {
+          "titulo": "Rins",
+          "texto": "Os rins têm forma de feijão e o tamanho de uma mão fechada. Eles filtram todo o sangue do corpo várias vezes por dia, tirando o que não presta e formando a urina. Também ajudam a controlar a pressão. Dá para viver bem com um rim só.",
+          "palavras": ["RINS", "FEIJÃO", "MÃO", "SANGUE", "CORPO", "DIA", "URINA", "PRESSÃO", "VIVER", "RIM"]
+        },
+        {
+          "titulo": "Sono",
+          "texto": "Passamos cerca de um terço da vida dormindo. Durante o sono, o corpo se recupera e o cérebro organiza as memórias do dia. Os sonhos mais vivos acontecem numa fase em que os olhos se mexem rápido por baixo das pálpebras. A girafa dorme pouquinho; já o coala dorme quase o dia todo.",
+          "palavras": ["TERÇO", "VIDA", "SONO", "CORPO", "CÉREBRO", "DIA", "SONHOS", "FASE", "OLHOS", "GIRAFA"]
+        },
+        {
+          "titulo": "Memória",
+          "texto": "A memória não fica guardada num só lugar do cérebro: ela se espalha por várias regiões. Cheiros, músicas e emoções ajudam a lembrar. Aprender coisas novas, como uma língua, um instrumento ou um jogo, ajuda a manter o cérebro ativo. Por isso, caça-palavras faz bem.",
+          "palavras": ["MEMÓRIA", "LUGAR", "CÉREBRO", "CHEIROS", "MÚSICAS", "NOVAS", "LÍNGUA", "JOGO", "ATIVO", "PALAVRAS"]
+        },
+        {
+          "titulo": "Água no corpo",
+          "texto": "Mais da metade do corpo de um adulto é água. Ela está no sangue, nos músculos e até nos ossos. Perdemos água todo dia pelo suor, pela respiração e pela urina, e por isso precisamos repor. Com a idade, a sensação de sede diminui, então vale beber água mesmo sem sentir sede.",
+          "palavras": ["METADE", "CORPO", "ADULTO", "ÁGUA", "SANGUE", "OSSOS", "SUOR", "URINA", "IDADE", "SEDE"]
+        },
+        {
+          "titulo": "Cabelos e unhas",
+          "texto": "Os cabelos crescem cerca de um centímetro por mês, e as unhas das mãos, alguns milímetros. As unhas dos pés crescem mais devagar. Temos cerca de cem mil fios na cabeça, e é normal perder dezenas por dia. Unhas e cabelos são feitos de queratina, a mesma proteína dos chifres dos animais.",
+          "palavras": ["CABELOS", "MÊS", "UNHAS", "MÃOS", "PÉS", "CEM", "MIL", "FIOS", "CABEÇA", "QUERATINA"]
+        }
+      ]
+    },
+    {
+      "nome": "Invenções",
+      "temas": [
+        {
+          "titulo": "Roda",
+          "texto": "A roda foi inventada há cerca de cinco mil e quinhentos anos, na Mesopotâmia, e no começo era usada para fazer vasos de barro. Só depois foi colocada em carroças. Curiosamente, povos antigos das Américas conheciam a roda em brinquedos, mas não a usavam para transporte.",
+          "palavras": ["RODA", "CINCO", "MIL", "ANOS", "VASOS", "BARRO", "CARROÇAS", "POVOS", "AMÉRICAS", "BRINQUEDOS"]
+        },
+        {
+          "titulo": "Escrita",
+          "texto": "A escrita foi inventada há mais de cinco mil anos pelos sumérios, na Mesopotâmia. Eles marcavam tábuas de barro com a ponta de um junco, formando sinais em forma de cunha. No começo, servia para anotar contas, como sacos de grãos e cabeças de gado.",
+          "palavras": ["ESCRITA", "CINCO", "MIL", "ANOS", "TÁBUAS", "BARRO", "PONTA", "JUNCO", "CONTAS", "GADO"]
+        },
+        {
+          "titulo": "Papel",
+          "texto": "O papel foi inventado na China há quase dois mil anos. Conta a tradição que Cai Lun, um funcionário do imperador, fez folhas com cascas de árvore, trapos de pano e restos de redes de pesca. Antes disso, se escrevia em seda, bambu, pedra e couro.",
+          "palavras": ["PAPEL", "CHINA", "MIL", "ANOS", "FOLHAS", "CASCAS", "PANO", "REDES", "SEDA", "BAMBU"]
+        },
+        {
+          "titulo": "Imprensa",
+          "texto": "Por volta de 1450, o alemão Johannes Gutenberg criou uma prensa com letras de metal que podiam ser trocadas de lugar. Antes, os livros eram copiados à mão, um por um. O primeiro grande livro impresso por ele foi uma Bíblia. Com isso, os livros ficaram mais baratos.",
+          "palavras": ["ALEMÃO", "GUTENBERG", "PRENSA", "LETRAS", "METAL", "LUGAR", "LIVROS", "MÃO", "BÍBLIA", "BARATOS"]
+        },
+        {
+          "titulo": "Relógio",
+          "texto": "Antes dos relógios, as horas eram medidas pela sombra do sol, por velas e por ampulhetas de areia. Os relógios mecânicos apareceram nas torres das igrejas da Europa, há uns setecentos anos. O relógio de pulso ficou popular há pouco mais de cem anos, e Santos-Dumont ajudou nisso.",
+          "palavras": ["HORAS", "SOMBRA", "SOL", "VELAS", "AREIA", "TORRES", "IGREJAS", "PULSO", "SANTOS", "DUMONT"]
+        },
+        {
+          "titulo": "Óculos",
+          "texto": "Os primeiros óculos surgiram na Itália, por volta de 1280. Eram duas lentes presas por um pino, que se apoiavam no nariz. As hastes, que encaixam nas orelhas, só vieram centenas de anos depois. Antes disso, quem enxergava mal usava uma pedra de lente sobre o texto para ler.",
+          "palavras": ["ITÁLIA", "LENTES", "PINO", "NARIZ", "HASTES", "ORELHAS", "ANOS", "PEDRA", "LENTE", "LER"]
+        },
+        {
+          "titulo": "Bússola",
+          "texto": "A bússola foi inventada na China. Ela tem uma agulha imantada que sempre aponta para o norte, guiada pelo magnetismo da Terra. Com ela, os navegadores podiam se orientar mesmo com o céu nublado. Foi essencial para as grandes navegações, como a que chegou ao Brasil.",
+          "palavras": ["BÚSSOLA", "CHINA", "AGULHA", "NORTE", "MAGNETISMO", "TERRA", "CÉU", "NUBLADO", "GRANDES", "BRASIL"]
+        },
+        {
+          "titulo": "Vacina",
+          "texto": "A primeira vacina foi criada em 1796 pelo médico inglês Edward Jenner, contra a varíola. Ele percebeu que as moças que ordenhavam vacas e pegavam uma doença leve do gado ficavam protegidas. Por isso o nome: vacina vem de vaca. No Brasil, Oswaldo Cruz foi pioneiro da vacinação.",
+          "palavras": ["VACINA", "MÉDICO", "EDWARD", "JENNER", "VARÍOLA", "VACAS", "GADO", "NOME", "VACA", "OSWALDO"]
+        },
+        {
+          "titulo": "Fotografia",
+          "texto": "A fotografia mais antiga que existe foi feita na França, por volta de 1826, por Nicéphore Niépce, e precisou de horas de exposição à luz. Antes dela, só quem podia pagar um pintor tinha um retrato. Dom Pedro Segundo foi um dos primeiros brasileiros a ter uma câmera.",
+          "palavras": ["ANTIGA", "FRANÇA", "HORAS", "LUZ", "PINTOR", "RETRATO", "DOM", "PEDRO", "SEGUNDO", "CÂMERA"]
+        },
+        {
+          "titulo": "Lâmpada",
+          "texto": "Vários inventores criaram lâmpadas no século dezenove, mas Thomas Edison ficou famoso, em 1879, por fazer uma que durava muitas horas e podia ser vendida para as casas. Antes, a luz da noite vinha de velas e lampiões. Hoje, as lâmpadas de LED gastam muito menos energia.",
+          "palavras": ["THOMAS", "EDISON", "HORAS", "CASAS", "LUZ", "NOITE", "VELAS", "LAMPIÕES", "LED", "ENERGIA"]
+        },
+        {
+          "titulo": "Telefone",
+          "texto": "O telefone foi patenteado em 1876 por Alexander Graham Bell. Dom Pedro Segundo viu a invenção numa exposição nos Estados Unidos e, ao ouvir a voz pelo aparelho, teria exclamado: Isto fala! Ele mandou instalar um dos primeiros telefones do Brasil no seu palácio.",
+          "palavras": ["GRAHAM", "BELL", "DOM", "PEDRO", "ESTADOS", "VOZ", "APARELHO", "FALA", "BRASIL", "PALÁCIO"]
+        },
+        {
+          "titulo": "Rádio",
+          "texto": "No fim do século dezenove, vários inventores fizeram transmissões sem fio. Um deles foi o padre brasileiro Roberto Landell de Moura, que transmitiu a voz humana em São Paulo, por volta de 1900. O rádio virou companheiro das famílias, com novelas, notícias e jogos de futebol.",
+          "palavras": ["FIO", "PADRE", "ROBERTO", "LANDELL", "MOURA", "VOZ", "PAULO", "NOVELAS", "JOGOS", "FUTEBOL"]
+        },
+        {
+          "titulo": "Televisão",
+          "texto": "A televisão foi desenvolvida por vários inventores nas décadas de 1920 e 1930. No Brasil, a primeira emissora, a TV Tupi, foi inaugurada em 1950 por Assis Chateaubriand. No começo, as imagens eram em preto e branco, e muita gente assistia na casa do vizinho.",
+          "palavras": ["BRASIL", "EMISSORA", "TUPI", "ASSIS", "IMAGENS", "PRETO", "BRANCO", "GENTE", "CASA", "VIZINHO"]
+        },
+        {
+          "titulo": "Avião",
+          "texto": "Em 1906, em Paris, Alberto Santos-Dumont voou com o 14-Bis, decolando sozinho, com as próprias rodas, diante de uma multidão. Por isso muitos o consideram o pai da aviação. Ele também criou dirigíveis e não quis patentear suas criações: queria que fossem de todos.",
+          "palavras": ["PARIS", "ALBERTO", "SANTOS", "DUMONT", "BIS", "RODAS", "MULTIDÃO", "PAI", "AVIAÇÃO", "TODOS"]
+        },
+        {
+          "titulo": "Bicicleta",
+          "texto": "A primeira bicicleta, criada em 1817 na Alemanha, não tinha pedais: a pessoa empurrava o chão com os pés. Os pedais vieram depois, primeiro presos na roda da frente. A bicicleta com corrente, parecida com a de hoje, surgiu por volta de 1885.",
+          "palavras": ["PRIMEIRA", "ALEMANHA", "PEDAIS", "PESSOA", "CHÃO", "PÉS", "RODA", "FRENTE", "CORRENTE", "HOJE"]
+        },
+        {
+          "titulo": "Trem",
+          "texto": "Os trens a vapor surgiram na Inglaterra, no começo do século dezenove. No Brasil, a primeira ferrovia foi inaugurada em 1854, pelo Barão de Mauá, no Rio de Janeiro. Por muito tempo, a maria-fumaça levou gente, café e cartas pelo interior do país.",
+          "palavras": ["TRENS", "VAPOR", "BRASIL", "BARÃO", "MAUÁ", "RIO", "MARIA", "FUMAÇA", "CAFÉ", "CARTAS"]
+        },
+        {
+          "titulo": "Máquina de costura",
+          "texto": "A máquina de costura ganhou força no século dezenove, e Isaac Singer ficou famoso por vendê-la para as casas, a prestação. As máquinas a pedal fizeram parte da vida de muitas famílias brasileiras: costureiras faziam roupas, cortinas e enxovais em casa.",
+          "palavras": ["MÁQUINA", "COSTURA", "ISAAC", "SINGER", "CASAS", "PEDAL", "VIDA", "ROUPAS", "CORTINAS", "CASA"]
+        },
+        {
+          "titulo": "Geladeira",
+          "texto": "Antes da geladeira, os alimentos eram conservados com sal, açúcar, defumação e até com blocos de gelo, vendidos de porta em porta. As geladeiras elétricas se espalharam pelas casas no século vinte. Para a comida durar, nasceram receitas como a carne de sol e o charque.",
+          "palavras": ["SAL", "AÇÚCAR", "BLOCOS", "GELO", "PORTA", "CASAS", "COMIDA", "CARNE", "SOL", "CHARQUE"]
+        },
+        {
+          "titulo": "Computador",
+          "texto": "Os primeiros computadores eletrônicos, nos anos 1940, ocupavam salas inteiras e pesavam toneladas. Hoje, um celular comum é milhões de vezes mais rápido que eles. A palavra computador vem de computar, que quer dizer calcular. Antes, computador era o nome de quem fazia contas à mão.",
+          "palavras": ["ANOS", "SALAS", "HOJE", "CELULAR", "PALAVRA", "COMPUTAR", "CALCULAR", "NOME", "CONTAS", "MÃO"]
+        },
+        {
+          "titulo": "Internet",
+          "texto": "A internet começou nos anos 1960 como uma rede nos Estados Unidos, ligando poucos computadores. A teia mundial, a web, com páginas e links, foi criada em 1989 por Tim Berners-Lee. No Brasil, a internet chegou às casas em 1995. Hoje ela liga bilhões de pessoas.",
+          "palavras": ["ANOS", "REDE", "ESTADOS", "TEIA", "WEB", "PÁGINAS", "TIM", "BRASIL", "CASAS", "HOJE"]
         }
       ]
     }
