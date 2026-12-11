@@ -1,0 +1,123 @@
+{
+  "formato": 1,
+  "id": "beta",
+  "nome": "Volume Beta",
+  "versao": 1,
+  "cacaPalavras": [
+    {
+      "nome": "Animais",
+      "temas": [
+        {
+          "titulo": "Urso-polar",
+          "texto": "O urso-polar vive no Ártico, perto do Polo Norte. Ele passa boa parte da vida sobre o gelo do mar e é um ótimo nadador. Por baixo dos pelos brancos, a pele dele é preta, o que ajuda a guardar o calor do sol.",
+          "palavras": ["URSO", "POLAR", "ÁRTICO", "GELO", "MAR", "NADADOR", "PELE", "PRETA", "CALOR", "SOL"]
+        },
+        {
+          "titulo": "Beija-flor",
+          "texto": "Um beija-flor que vive em Cuba é a menor ave do mundo: pesa cerca de dois gramas. Ele bate as asas tão rápido que consegue ficar parado no ar. Para ter energia, visita centenas de flores por dia em busca de néctar.",
+          "palavras": ["CUBA", "AVE", "MUNDO", "ASAS", "RÁPIDO", "PARADO", "FLORES", "NÉCTAR", "GRAMAS", "ENERGIA"]
+        },
+        {
+          "titulo": "Tartaruga-marinha",
+          "texto": "As tartarugas marinhas vivem no mar, mas as fêmeas voltam à praia para botar os ovos na areia. Muitas voltam para a mesma praia onde nasceram, mesmo depois de muitos anos.",
+          "palavras": ["TARTARUGAS", "MAR", "PRAIA", "OVOS", "AREIA", "FÊMEAS", "ANOS", "NASCERAM", "MESMA"]
+        },
+        {
+          "titulo": "Golfinho",
+          "texto": "Os golfinhos respiram ar, como nós. Eles dormem com metade do cérebro de cada vez, para não se esquecerem de subir e respirar. Cada golfinho tem um assobio próprio, que funciona como um nome.",
+          "palavras": ["GOLFINHOS", "CÉREBRO", "ASSOBIO", "NOME", "SUBIR", "DORMEM", "METADE", "NÓS", "RESPIRAR"]
+        }
+      ]
+    },
+    {
+      "nome": "Frutas",
+      "temas": [
+        {
+          "titulo": "Banana",
+          "texto": "A bananeira não é uma árvore: é uma erva gigante, sem tronco de madeira. Cada cacho pode ter mais de cem bananas. A fruta é rica em potássio, que faz bem para os músculos.",
+          "palavras": ["ERVA", "ÁRVORE", "CACHO", "TRONCO", "MADEIRA", "CEM", "FRUTA", "RICA", "BANANAS", "MÚSCULOS"]
+        },
+        {
+          "titulo": "Caju",
+          "texto": "O caju que a gente come é, na verdade, um falso fruto. A fruta de verdade é a castanha, que fica pendurada embaixo. O Brasil é a terra natal do cajueiro, que gosta de sol e de calor.",
+          "palavras": ["CAJU", "FALSO", "FRUTO", "CASTANHA", "BRASIL", "TERRA", "SOL", "CALOR", "CAJUEIRO", "NATAL"]
+        },
+        {
+          "titulo": "Laranja",
+          "texto": "A laranja veio da Ásia e chegou ao Brasil com os portugueses. Hoje o Brasil é o maior produtor de laranja do mundo, e boa parte da colheita vira suco.",
+          "palavras": ["LARANJA", "ÁSIA", "BRASIL", "SUCO", "MUNDO", "MAIOR", "HOJE", "PRODUTOR", "COLHEITA"]
+        },
+        {
+          "titulo": "Abacaxi",
+          "texto": "O abacaxi nasce de uma planta baixa, perto do chão, e não em árvores. Cada planta leva mais de um ano para dar um único abacaxi. A coroa de folhas pode ser plantada para nascer um pé novo.",
+          "palavras": ["ABACAXI", "PLANTA", "CHÃO", "ANO", "COROA", "FOLHAS", "NOVO", "ÚNICO", "ÁRVORES", "BAIXA"]
+        }
+      ]
+    },
+    {
+      "nome": "Cores",
+      "temas": [
+        {
+          "titulo": "Por que o céu é azul?",
+          "texto": "O céu é azul porque a luz do sol se espalha no ar, e a cor azul se espalha mais que as outras. No fim da tarde, a luz atravessa mais ar e o céu fica laranja e vermelho.",
+          "palavras": ["CÉU", "AZUL", "LUZ", "SOL", "COR", "TARDE", "FIM", "LARANJA", "VERMELHO", "ESPALHA"]
+        },
+        {
+          "titulo": "Flamingo",
+          "texto": "Os flamingos nascem cinzentos. Eles ficam cor-de-rosa por causa do que comem: pequenos camarões e algas da água salgada.",
+          "palavras": ["FLAMINGOS", "ROSA", "COR", "ALGAS", "ÁGUA", "NASCEM", "COMEM", "CAMARÕES", "CINZENTOS", "SALGADA"]
+        },
+        {
+          "titulo": "Arco-íris",
+          "texto": "O arco-íris aparece quando o sol brilha atrás de nós e há gotas de chuva no ar. Cada gota separa a luz branca em várias cores: vermelho, laranja, amarelo, verde, azul e violeta.",
+          "palavras": ["ARCO", "ÍRIS", "SOL", "CHUVA", "GOTAS", "LUZ", "BRANCA", "VERDE", "AMARELO", "VIOLETA"]
+        }
+      ]
+    },
+    {
+      "nome": "Casa",
+      "temas": [
+        {
+          "titulo": "Fogão a lenha",
+          "texto": "Antes do fogão a gás, muita comida era feita no fogão a lenha. Ele esquentava a cozinha inteira nos dias frios, e a panela de ferro passava horas no fogo.",
+          "palavras": ["FOGÃO", "LENHA", "GÁS", "COMIDA", "PANELA", "FERRO", "FOGO", "FRIOS", "HORAS", "COZINHA"]
+        },
+        {
+          "titulo": "Telha de barro",
+          "texto": "As telhas de barro são feitas de argila cozida no forno. Elas ajudam a deixar a casa mais fresca no calor e duram muitos anos no telhado.",
+          "palavras": ["TELHAS", "BARRO", "ARGILA", "FORNO", "CASA", "FRESCA", "CALOR", "ANOS", "TELHADO", "COZIDA"]
+        },
+        {
+          "titulo": "Vidro da janela",
+          "texto": "O vidro da janela é feito de areia derretida em fornos muito quentes. Antigamente, o vidro era tão caro que muitas casas tinham janelas pequenas.",
+          "palavras": ["VIDRO", "JANELA", "AREIA", "FORNOS", "CARO", "CASAS", "QUENTES", "JANELAS", "DERRETIDA"]
+        }
+      ]
+    },
+    {
+      "nome": "Países",
+      "temas": [
+        {
+          "titulo": "Brasil",
+          "texto": "O Brasil é o maior país da América do Sul e o único da região onde se fala português. A Floresta Amazônica cobre boa parte do norte do país.",
+          "palavras": ["BRASIL", "MAIOR", "PAÍS", "SUL", "NORTE", "ÚNICO", "AMÉRICA", "FLORESTA", "PORTUGUÊS", "AMAZÔNICA"]
+        },
+        {
+          "titulo": "Japão",
+          "texto": "O Japão é formado por milhares de ilhas. Lá, o trem-bala passa de trezentos quilômetros por hora e quase nunca atrasa. O monte Fuji é o ponto mais alto do país.",
+          "palavras": ["JAPÃO", "ILHAS", "TREM", "BALA", "HORA", "MONTE", "FUJI", "ALTO", "PAÍS", "MILHARES"]
+        },
+        {
+          "titulo": "Egito",
+          "texto": "No Egito ficam as pirâmides de Gizé, construídas há mais de quatro mil anos. O rio Nilo atravessa o deserto e foi ele que permitiu a vida e a agricultura na região.",
+          "palavras": ["EGITO", "GIZÉ", "MIL", "ANOS", "RIO", "NILO", "VIDA", "DESERTO", "PIRÂMIDES", "QUATRO"]
+        },
+        {
+          "titulo": "Itália",
+          "texto": "A Itália tem o formato de uma bota. Foi lá que nasceu a pizza, na cidade de Nápoles. Roma, a capital, guarda o Coliseu, uma arena com quase dois mil anos.",
+          "palavras": ["ITÁLIA", "BOTA", "PIZZA", "ROMA", "ARENA", "ANOS", "CIDADE", "NÁPOLES", "CAPITAL", "COLISEU"]
+        }
+      ]
+    }
+  ]
+}
