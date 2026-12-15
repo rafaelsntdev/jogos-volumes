@@ -2,7 +2,7 @@
   "formato": 1,
   "id": "beta",
   "nome": "Volume Beta",
-  "versao": 3,
+  "versao": 4,
   "cacaPalavras": [
     {
       "nome": "Bíblia",
@@ -99,12 +99,12 @@
         },
         {
           "titulo": "Multiplicação dos pães",
-          "texto": "Uma grande multidão seguia Jesus para ouvi-lo, e já era tarde. Um menino tinha apenas cinco pães e dois peixes. Jesus agradeceu, partiu os pães, e todos comeram até ficar satisfeitos. Ainda sobraram doze cestos cheios. Cerca de cinco mil homens estavam ali.",
+          "texto": "Cerca de cinco mil homens seguiam Jesus para ouvi-lo, e já era tarde. Um menino tinha apenas cinco pães e dois peixes. Jesus agradeceu, partiu os pães, e a multidão comeu até ficar satisfeita. Ainda sobraram doze cestos cheios.",
           "palavras": ["JESUS", "MENINO", "CINCO", "PÃES", "DOIS", "PEIXES", "DOZE", "CESTOS", "MIL", "MULTIDÃO"]
         },
         {
           "titulo": "O Bom Samaritano",
-          "texto": "Jesus contou a história de um homem que foi assaltado e deixado ferido na estrada. Um sacerdote passou e não parou. Um levita também seguiu em frente. Mas um samaritano, que era estrangeiro, cuidou dos ferimentos, levou o homem a uma hospedaria e pagou por tudo.",
+          "texto": "Jesus contou a história de um homem que foi assaltado e deixado ferido na estrada. Um sacerdote passou e não parou. Um levita também seguiu em frente. Mas um samaritano, de um povo malvisto pelos judeus da época, cuidou dos ferimentos, levou o homem a uma hospedaria e pagou por tudo.",
           "palavras": ["JESUS", "HOMEM", "FERIDO", "ESTRADA", "LEVITA", "SAMARITANO", "SACERDOTE", "HISTÓRIA", "PAGOU", "TUDO"]
         }
       ]
@@ -224,7 +224,7 @@
         },
         {
           "titulo": "Arara-azul",
-          "texto": "A arara-azul é o maior papagaio do mundo e pode medir cerca de um metro da cabeça à ponta da cauda. Vive no Pantanal e se alimenta de cocos de palmeira, que quebra com o bico forte. Ela quase desapareceu, mas foi salva por projetos de proteção.",
+          "texto": "A arara-azul é o maior papagaio do mundo e pode medir cerca de um metro da cabeça à ponta da cauda. Vive principalmente no Pantanal e se alimenta de cocos de palmeira, que quebra com o bico forte. Ela quase desapareceu, mas projetos de proteção ajudaram a salvá-la.",
           "palavras": ["ARARA", "AZUL", "MAIOR", "METRO", "CAUDA", "PANTANAL", "COCOS", "PALMEIRA", "BICO", "SALVA"]
         },
         {
@@ -389,8 +389,8 @@
         },
         {
           "titulo": "Peru",
-          "texto": "No Peru ficam as ruínas de Machu Picchu, uma cidade inca construída no alto das montanhas, por volta de 1450. Os incas faziam muros de pedra tão bem encaixados que não cabe nem uma folha entre elas. A batata nasceu nos Andes, e lá existem milhares de tipos.",
-          "palavras": ["PERU", "CIDADE", "INCA", "MONTANHAS", "MUROS", "PEDRA", "FOLHA", "BATATA", "ANDES", "TIPOS"]
+          "texto": "No Peru ficam as ruínas de Machu Picchu, uma cidade inca construída no alto das montanhas, por volta de 1450. Os incas faziam muros com pedras tão bem encaixadas que não cabe nem uma folha entre elas. A batata nasceu nos Andes, e lá existem milhares de tipos.",
+          "palavras": ["PERU", "CIDADE", "INCA", "MONTANHAS", "MUROS", "PEDRAS", "FOLHA", "BATATA", "ANDES", "TIPOS"]
         },
         {
           "titulo": "Estados Unidos",
@@ -434,7 +434,7 @@
         },
         {
           "titulo": "Pinguins",
-          "texto": "O pinguim-imperador vive na Antártida e é o maior pinguim do mundo. No inverno, o pai fica meses de pé, sem comer, com o ovo apoiado nos pés para mantê-lo quente. Já o pinguim-de-magalhães, menor, às vezes aparece nas praias do Sul do Brasil no inverno.",
+          "texto": "O pinguim-imperador vive na Antártida e é o maior pinguim do mundo. No inverno, o pai passa uns dois meses de pé, sem comer, com o ovo apoiado nos pés para mantê-lo quente. Já o pinguim-de-magalhães, menor, às vezes aparece nas praias do Sul do Brasil no inverno.",
           "palavras": ["PINGUIM", "ANTÁRTIDA", "MAIOR", "MUNDO", "INVERNO", "PAI", "MESES", "OVO", "PRAIAS", "SUL"]
         },
         {
@@ -454,7 +454,7 @@
         },
         {
           "titulo": "Girafa",
-          "texto": "A girafa é o animal mais alto do mundo e pode chegar a cinco metros. Seu pescoço é enorme, mas tem o mesmo número de ossos que o nosso: sete. A língua escura e comprida ajuda a pegar folhas entre os espinhos das acácias. Ela dorme pouco, às vezes em pé.",
+          "texto": "A girafa é o animal mais alto do mundo e pode passar de cinco metros. Seu pescoço é enorme, mas tem o mesmo número de ossos que o nosso: sete. A língua escura e comprida ajuda a pegar folhas entre os espinhos das acácias. Ela dorme pouco, às vezes em pé.",
           "palavras": ["GIRAFA", "ALTO", "MUNDO", "CINCO", "METROS", "PESCOÇO", "OSSOS", "SETE", "LÍNGUA", "FOLHAS"]
         },
         {
@@ -504,7 +504,7 @@
         },
         {
           "titulo": "Tubarão-branco",
-          "texto": "O tubarão-branco é um dos maiores peixes predadores do mar e pode passar de seis metros. Sente cheiro de sangue de muito longe e percebe pequenos sinais elétricos dos animais. Ao longo da vida, troca milhares de dentes. Ataques a pessoas são raros.",
+          "texto": "O tubarão-branco é um dos maiores peixes predadores do mar e pode chegar a seis metros. Sente cheiro de sangue de muito longe e percebe pequenos sinais elétricos dos animais. Ao longo da vida, troca milhares de dentes. Ataques a pessoas são raros.",
           "palavras": ["TUBARÃO", "BRANCO", "PEIXES", "MAR", "SEIS", "METROS", "SANGUE", "VIDA", "DENTES", "RAROS"]
         },
         {
@@ -604,7 +604,7 @@
         },
         {
           "titulo": "Bandeira do Brasil",
-          "texto": "A bandeira do Brasil foi criada em 1889, logo após a Proclamação da República. O verde e o amarelo vieram das cores das famílias imperiais. As estrelas mostram o céu do Rio de Janeiro na manhã de 15 de novembro de 1889, e cada uma representa um estado.",
+          "texto": "A bandeira do Brasil foi criada em 1889, logo após a Proclamação da República. O verde e o amarelo vieram das cores das famílias imperiais. As estrelas mostram o céu do Rio de Janeiro na manhã de 15 de novembro de 1889, e cada uma representa um estado ou o Distrito Federal.",
           "palavras": ["BANDEIRA", "BRASIL", "VERDE", "AMARELO", "CORES", "ESTRELAS", "CÉU", "RIO", "MANHÃ", "ESTADO"]
         },
         {
@@ -704,7 +704,7 @@
         },
         {
           "titulo": "Tacacá",
-          "texto": "O tacacá é tomado quente, numa cuia, nas tardes de Belém. Prepare o tucupi, caldo amarelo tirado da mandioca, fervido com alho, chicória e sal. Na cuia, coloque goma de tapioca cozida, camarões secos e folhas de jambu cozidas. Complete com o tucupi bem quente. O jambu deixa a boca dormente.",
+          "texto": "O tacacá é tomado quente, numa cuia, nas tardes de Belém. Use o tucupi, caldo amarelo tirado da mandioca, que precisa ferver por bastante tempo; tempere com alho, chicória e sal. Na cuia, coloque goma de tapioca cozida, camarões secos e folhas de jambu cozidas. Complete com o tucupi bem quente. O jambu deixa a boca dormente.",
           "palavras": ["CUIA", "BELÉM", "TUCUPI", "CALDO", "ALHO", "SAL", "GOMA", "FOLHAS", "JAMBU", "BOCA"]
         },
         {
@@ -804,7 +804,7 @@
         },
         {
           "titulo": "Manjericão",
-          "texto": "O manjericão é a erva preferida dos italianos e não pode faltar no molho de tomate e na pizza. É a base do pesto, um molho com azeite, alho e queijo. Para a planta durar mais, corte as flores quando aparecerem: assim ela continua dando folhas.",
+          "texto": "O manjericão é uma erva muito usada pelos italianos e não pode faltar no molho de tomate e na pizza. É a base do pesto, um molho com azeite, alho e queijo. Para a planta durar mais, corte as flores quando aparecerem: assim ela continua dando folhas.",
           "palavras": ["ERVA", "MOLHO", "TOMATE", "PIZZA", "PESTO", "AZEITE", "ALHO", "QUEIJO", "FLORES", "FOLHAS"]
         },
         {
@@ -824,7 +824,7 @@
         },
         {
           "titulo": "Araucária",
-          "texto": "A araucária, ou pinheiro-do-paraná, é a árvore símbolo do Sul. Tem a copa em forma de taça e pode viver centenas de anos. Suas pinhas guardam o pinhão, alimento de pessoas e animais no inverno. É uma árvore ameaçada, e por isso o corte é proibido.",
+          "texto": "A araucária, ou pinheiro-do-paraná, é a árvore símbolo do Sul. Tem a copa em forma de taça e pode viver centenas de anos. Suas pinhas guardam o pinhão, alimento de pessoas e animais no inverno. É uma árvore ameaçada e, por isso, protegida por lei.",
           "palavras": ["PINHEIRO", "PARANÁ", "ÁRVORE", "SUL", "COPA", "TAÇA", "ANOS", "PINHAS", "PINHÃO", "INVERNO"]
         },
         {
@@ -854,12 +854,12 @@
         },
         {
           "titulo": "Cérebro",
-          "texto": "O cérebro pesa cerca de um quilo e meio e é formado por bilhões de neurônios, que conversam por sinais elétricos. Mesmo sendo pequeno, usa uns vinte por cento da energia do corpo. Ele nunca para: até durante o sono continua trabalhando e organizando as lembranças.",
-          "palavras": ["CÉREBRO", "QUILO", "MEIO", "NEURÔNIOS", "SINAIS", "VINTE", "ENERGIA", "CORPO", "SONO", "LEMBRANÇAS"]
+          "texto": "O cérebro pesa cerca de um quilo e trezentos gramas e é formado por bilhões de neurônios, que conversam por sinais elétricos. Mesmo sendo pequeno, usa uns vinte por cento da energia do corpo. Ele nunca para: até durante o sono continua trabalhando e organizando as lembranças.",
+          "palavras": ["CÉREBRO", "QUILO", "NEURÔNIOS", "SINAIS", "VINTE", "ENERGIA", "CORPO", "SONO", "LEMBRANÇAS", "GRAMAS"]
         },
         {
           "titulo": "Pulmões",
-          "texto": "Respiramos cerca de vinte mil vezes por dia, quase sempre sem perceber. Os pulmões são cheios de saquinhos de ar, os alvéolos. Se fossem abertos e esticados, cobririam uma área parecida com a de uma quadra de tênis. O pulmão esquerdo é um pouco menor, para dar espaço ao coração.",
+          "texto": "Respiramos cerca de vinte mil vezes por dia, quase sempre sem perceber. Os pulmões são cheios de saquinhos de ar, os alvéolos. Se fossem abertos e esticados, cobririam uma área parecida com a de meia quadra de tênis. O pulmão esquerdo é um pouco menor, para dar espaço ao coração.",
           "palavras": ["VINTE", "MIL", "DIA", "PULMÕES", "ALVÉOLOS", "ÁREA", "QUADRA", "TÊNIS", "ESPAÇO", "CORAÇÃO"]
         },
         {
