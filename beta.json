@@ -2,7 +2,7 @@
   "formato": 1,
   "id": "beta",
   "nome": "Volume Beta",
-  "versao": 2,
+  "versao": 3,
   "cacaPalavras": [
     {
       "nome": "Bíblia",
@@ -1053,6 +1053,40 @@
           "palavras": ["ANOS", "REDE", "ESTADOS", "TEIA", "WEB", "PÁGINAS", "TIM", "BRASIL", "CASAS", "HOJE"]
         }
       ]
+    }
+  ],
+  "memoria": [
+    {
+      "nome": "Frutas",
+      "figuras": ["🍎", "🍌", "🍇", "🍓", "🍍", "🍉", "🍒", "🍋", "🍑", "🍐"]
+    },
+    {
+      "nome": "Animais",
+      "figuras": ["🐶", "🐱", "🐮", "🐷", "🐸", "🐵", "🐔", "🐴", "🐰", "🐘"]
+    },
+    {
+      "nome": "Natureza",
+      "figuras": ["🌻", "🌳", "🌵", "🍄", "🌙", "⭐", "🌈", "☀️", "❄️", "🌷"]
+    },
+    {
+      "nome": "Fundo do mar",
+      "figuras": ["🐟", "🐠", "🐬", "🐳", "🐙", "🦀", "🐚", "🐢", "⚓", "🌊"]
+    },
+    {
+      "nome": "Comidas",
+      "figuras": ["🍞", "🍰", "🍪", "🍩", "🍦", "🍫", "🍭", "🍕", "🍳", "🍚"]
+    },
+    {
+      "nome": "Transportes",
+      "figuras": ["🚗", "🚌", "🚲", "🚂", "✈️", "🚢", "🚁", "🚜", "🚑", "🚒"]
+    },
+    {
+      "nome": "Objetos da casa",
+      "figuras": ["⏰", "🔑", "🎁", "☂️", "✏️", "📚", "💡", "🔔", "🎈", "📺"]
+    },
+    {
+      "nome": "Lazer",
+      "figuras": ["⚽", "🏀", "🎾", "🎣", "🎸", "🎹", "🎨", "🎲", "🏆", "🎤"]
     }
   ]
 }
